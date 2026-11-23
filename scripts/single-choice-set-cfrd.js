@@ -750,7 +750,8 @@ H5P.SingleChoiceSetCFRD = (function ($, UI, Question, SingleChoice, SolutionView
       scoreRatio,
       self.contentId,
       score,
-      maxScore
+      maxScore,
+      { allowHtml: true, omitLead: true }
     );
 
     if (resolved && resolved.html && resolved.html.trim().length > 0) {
@@ -769,6 +770,11 @@ H5P.SingleChoiceSetCFRD = (function ($, UI, Question, SingleChoice, SolutionView
 
     // Inline en la diapositiva de resultados (patrón upstream), sin popup.
     self.setFeedback(feedbackText, score, maxScore, self.l10n.scoreBarLabel);
+    if (resolved && resolved.feedbackBodyFontSize != null && self.$container) {
+      self.$container
+        .find('.h5p-question-feedback-content-text')
+        .css('--h5p-q-feedback-body-size', Number(resolved.feedbackBodyFontSize) + 'em');
+    }
     applyActivityAppearance(self);
 
     if (score === self.options.choices.length) {

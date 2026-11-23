@@ -1,1135 +1,1113 @@
 {
-  "semantics": [
-    {
-      "label": "Instrucciones",
-      "fields": [
-        {
-          "label": "Mostrar instrucciones"
-        },
-        {
-          "label": "Texto de las instrucciones"
-        },
-        {
-          "label": "Modo de visualización",
-          "options": [
-            {
-              "label": "Solo introducción"
-            },
-            {
-              "label": "Solo pestaña"
-            },
-            {
-              "label": "Introducción y pestaña"
-            }
-          ]
-        },
-        {
-          "label": "Texto del botón de la introducción",
-          "default": "Comenzar"
-        },
-        {
-          "label": "Texto del botón de la pestaña (cerrada)",
-          "description": "Se muestra cuando la pestaña de instrucciones está contraída.",
-          "default": "Instrucciones"
-        },
-        {
-          "label": "Texto del botón de la pestaña (abierta)",
-          "description": "Se muestra cuando la pestaña de instrucciones está expandida. Si está vacío, reutiliza el texto de pestaña cerrada.",
-          "default": "Ocultar"
-        },
-        {
-          "label": "Mostrar la pestaña contraída al cargar"
-        },
-        {
-          "label": "Animación",
-          "fields": [
-            {
-              "label": "Duración de la cortina de introducción",
-              "description": "Velocidad de apertura/cierre de la cortina de introducción en milisegundos."
-            },
-            {
-              "label": "Duración de apertura/cierre de la pestaña",
-              "description": "Velocidad de apertura/cierre de la pestaña de instrucciones en milisegundos."
-            },
-            {
-              "label": "Desplazamiento extra al cerrar la pestaña",
-              "description": "Margen adicional (en px) cuando la pestaña está cerrada. 0 la deja al ras; valores más altos la ocultan más."
-            }
-          ]
-        },
-        {
-          "label": "Apariencia de las instrucciones",
-          "fields": [
-            {
-              "label": "Ventana de introducción",
-              "fields": [
-                {
-                  "label": "Usar fondo en degradado"
-                },
-                {
-                  "label": "Color de fondo de la introducción"
-                },
-                {
-                  "label": "Fondo en degradado",
-                  "fields": [
-                    {
-                      "label": "Ángulo del degradado",
-                      "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                    },
-                    {
-                      "label": "Color inicial del degradado"
-                    },
-                    {
-                      "label": "Color final del degradado"
-                    }
-                  ]
-                },
-                {
-                  "label": "Color del texto de la introducción"
-                },
-                {
-                  "label": "Relleno del texto",
-                  "description": "Espaciado interior alrededor del texto de introducción y del botón comenzar, en unidades rem.",
-                  "fields": [
-                    {
-                      "label": "Superior",
-                      "default": 2
-                    },
-                    {
-                      "label": "Derecho",
-                      "default": 2
-                    },
-                    {
-                      "label": "Inferior",
-                      "default": 2
-                    },
-                    {
-                      "label": "Izquierdo",
-                      "default": 2
-                    }
-                  ]
-                },
-                {
-                  "label": "Botón comenzar",
-                  "fields": [
-                    {
-                      "label": "Usar fondo en degradado"
-                    },
-                    {
-                      "label": "Color de fondo del botón"
-                    },
-                    {
-                      "label": "Fondo en degradado",
-                      "fields": [
-                        {
-                          "label": "Ángulo del degradado",
-                          "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                        },
-                        {
-                          "label": "Color inicial del degradado"
-                        },
-                        {
-                          "label": "Color final del degradado"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Color del texto del botón"
-                    },
-                    {
-                      "label": "Usar fondo en degradado al pasar el cursor"
-                    },
-                    {
-                      "label": "Color de fondo del botón al pasar el cursor"
-                    },
-                    {
-                      "label": "Fondo en degradado al pasar el cursor",
-                      "fields": [
-                        {
-                          "label": "Ángulo del degradado",
-                          "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                        },
-                        {
-                          "label": "Color inicial del degradado"
-                        },
-                        {
-                          "label": "Color final del degradado"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Color del texto del botón al pasar el cursor"
-                    },
-                    {
-                      "label": "Usar borde en el botón"
-                    },
-                    {
-                      "label": "Ajustes del borde",
-                      "fields": [
-                        {
-                          "label": "Color del borde del botón"
-                        },
-                        {
-                          "label": "Color del borde del botón al pasar el cursor"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Radio del borde del botón",
-                      "description": "Redondeo de las esquinas en unidades rem."
-                    },
-                    {
-                      "label": "Ancho del botón",
-                      "description": "Ancho máximo del botón Comenzar en unidades rem. Nunca supera el 100 % del espacio disponible.",
-                      "default": 18
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "label": "Pestaña de instrucciones",
-              "fields": [
-                {
-                  "label": "Usar fondo en degradado"
-                },
-                {
-                  "label": "Color de fondo de la pestaña"
-                },
-                {
-                  "label": "Fondo en degradado",
-                  "fields": [
-                    {
-                      "label": "Ángulo del degradado",
-                      "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                    },
-                    {
-                      "label": "Color inicial del degradado"
-                    },
-                    {
-                      "label": "Color final del degradado"
-                    }
-                  ]
-                },
-                {
-                  "label": "Color del texto de la pestaña"
-                },
-                {
-                  "label": "Relleno del texto",
-                  "description": "Espaciado interior del panel de contenido de la pestaña, en unidades rem.",
-                  "fields": [
-                    {
-                      "label": "Superior",
-                      "default": 1
-                    },
-                    {
-                      "label": "Derecho",
-                      "default": 1.5
-                    },
-                    {
-                      "label": "Inferior",
-                      "default": 1
-                    },
-                    {
-                      "label": "Izquierdo",
-                      "default": 1.5
-                    }
-                  ]
-                },
-                {
-                  "label": "Color del borde del contenido de la pestaña"
-                },
-                {
-                  "label": "Posición del botón de la pestaña",
-                  "options": [
-                    {
-                      "label": "Izquierda"
-                    },
-                    {
-                      "label": "Centro"
-                    },
-                    {
-                      "label": "Derecha"
-                    }
-                  ]
-                },
-                {
-                  "label": "Botón de la pestaña",
-                  "fields": [
-                    {
-                      "label": "Usar fondo en degradado"
-                    },
-                    {
-                      "label": "Color de fondo del botón"
-                    },
-                    {
-                      "label": "Fondo en degradado",
-                      "fields": [
-                        {
-                          "label": "Ángulo del degradado",
-                          "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                        },
-                        {
-                          "label": "Color inicial del degradado"
-                        },
-                        {
-                          "label": "Color final del degradado"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Color del texto del botón"
-                    },
-                    {
-                      "label": "Usar fondo en degradado al pasar el cursor"
-                    },
-                    {
-                      "label": "Color de fondo del botón al pasar el cursor"
-                    },
-                    {
-                      "label": "Fondo en degradado al pasar el cursor",
-                      "fields": [
-                        {
-                          "label": "Ángulo del degradado",
-                          "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                        },
-                        {
-                          "label": "Color inicial del degradado"
-                        },
-                        {
-                          "label": "Color final del degradado"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Color del texto del botón al pasar el cursor"
-                    },
-                    {
-                      "label": "Usar borde en el botón"
-                    },
-                    {
-                      "label": "Ajustes del borde",
-                      "fields": [
-                        {
-                          "label": "Color del borde del botón"
-                        },
-                        {
-                          "label": "Color del borde del botón al pasar el cursor"
-                        }
-                      ]
-                    },
-                    {
-                      "label": "Radio del borde del botón",
-                      "description": "Redondeo de las esquinas en unidades rem."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Lista de preguntas",
-      "entity": "pregunta",
-      "widgets": [
-        {
-          "label": "Por defecto"
-        },
-        {
-          "label": "Textual"
-        }
-      ],
-      "field": {
-        "label": "Pregunta y alternativas",
-        "fields": [
-          {
-            "label": "Pregunta"
-          },
-          {
-            "label": "Contexto (opcional)",
-            "fields": [
-              {
-                "label": "Texto de contexto",
-                "description": "Texto de apoyo opcional que se muestra junto a la pregunta."
-              },
-              {
-                "label": "Imagen de contexto",
-                "fields": [
-                  {
-                    "label": "Imagen",
-                    "description": "Imagen de apoyo opcional que se muestra junto a la pregunta."
-                  },
-                  {
-                    "label": "Desactivar zoom de imagen"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "label": "Alternativas",
-            "description": "Si el barajado de alternativas está activo, la primera alternativa es la correcta. Si el barajado está desactivado, marque la alternativa correcta con la casilla \"Correcta\".",
-            "entity": "respuesta",
-            "field": {
-              "label": "Alternativa",
-              "fields": [
-                {
-                  "label": "Texto"
-                },
-                {
-                  "label": "Correcta",
-                  "description": "Solo aplica cuando el barajado de alternativas está desactivado."
-                }
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "label": "Retroalimentación Global",
-      "fields": [
-        {
-          "label": "Color de fondo de zona de retroalimentación",
-          "default": "#ffffff"
-        },
-        {
-          "label": "Color de texto de la zona de retroalimentación",
-          "default": "#333333"
-        },
-        {
-          "widgets": [
-            {
-              "label": "Por defecto"
-            }
-          ],
-          "label": "Definir retroalimentación personalizada para cualquier rango de puntuación",
-          "description": "Haz clic en el botón \"Añadir rango\" para añadir los rangos que necesites. Ejemplo: 0-20% Mala puntuación, 21-91% Puntuación Media, 91-100% ¡Puntuación Estupenda!",
-          "entity": "rango",
-          "field": {
-            "fields": [
-              {
-                "label": "Rango de puntuación"
-              },
-              {},
-              {
-                "label": "Retroalimentación para el rango de puntuación definido",
-                "placeholder": "Escribe tu retroalimentación"
-              },
-              {
-                "label": "Configuración de apariencia",
-                "fields": [
-                  {
-                    "label": "Texto destacado inicial",
-                    "placeholder": "p. ej. ¡Correcto! o Incorrecto"
-                  },
-                  {
-                    "label": "Texto destacado en negrita"
-                  },
-                  {
-                    "label": "Color del texto destacado",
-                    "default": "#1a73d9"
-                  },
-                  {
-                    "label": "Alineación del texto",
-                    "description": "Solo se usa cuando no hay imagen de retroalimentación. Con imagen, la alineación depende de su posición (izquierda/derecha: alineado a la izquierda; encima: centrado).",
-                    "options": [
+    "semantics":  [
                       {
-                        "label": "Izquierda"
+                          "label":  "Instrucciones",
+                          "fields":  [
+                                         {
+                                             "label":  "Mostrar instrucciones"
+                                         },
+                                         {
+                                             "label":  "Texto de las instrucciones"
+                                         },
+                                         {
+                                             "label":  "Modo de visualización",
+                                             "options":  [
+                                                             {
+                                                                 "label":  "Solo introducción"
+                                                             },
+                                                             {
+                                                                 "label":  "Solo pestaña"
+                                                             },
+                                                             {
+                                                                 "label":  "Introducción y pestaña"
+                                                             }
+                                                         ]
+                                         },
+                                         {
+                                             "label":  "Texto del botón de la introducción",
+                                             "default":  "Comenzar"
+                                         },
+                                         {
+                                             "label":  "Texto del botón de la pestaña (cerrada)",
+                                             "description":  "Se muestra cuando la pestaña de instrucciones está contraída.",
+                                             "default":  "Instrucciones"
+                                         },
+                                         {
+                                             "label":  "Texto del botón de la pestaña (abierta)",
+                                             "description":  "Se muestra cuando la pestaña de instrucciones está expandida. Si está vacío, reutiliza el texto de pestaña cerrada.",
+                                             "default":  "Ocultar"
+                                         },
+                                         {
+                                             "label":  "Mostrar la pestaña contraída al cargar"
+                                         },
+                                         {
+                                             "label":  "Animación",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Duración de la cortina de introducción",
+                                                                "description":  "Velocidad de apertura/cierre de la cortina de introducción en milisegundos."
+                                                            },
+                                                            {
+                                                                "label":  "Duración de apertura/cierre de la pestaña",
+                                                                "description":  "Velocidad de apertura/cierre de la pestaña de instrucciones en milisegundos."
+                                                            },
+                                                            {
+                                                                "label":  "Desplazamiento extra al cerrar la pestaña",
+                                                                "description":  "Margen adicional (en px) cuando la pestaña está cerrada. 0 la deja al ras; valores más altos la ocultan más."
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Apariencia de las instrucciones",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Ventana de introducción",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Usar fondo en degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color de fondo de la introducción"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Fondo en degradado",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Ángulo del degradado",
+                                                                                                      "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color inicial del degradado"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color final del degradado"
+                                                                                                  }
+                                                                                              ]
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del texto de la introducción"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Relleno del texto",
+                                                                                   "description":  "Espaciado interior alrededor del texto de introducción y del botón comenzar, en unidades rem.",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Superior",
+                                                                                                      "default":  2
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Derecho",
+                                                                                                      "default":  2
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Inferior",
+                                                                                                      "default":  2
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Izquierdo",
+                                                                                                      "default":  2
+                                                                                                  }
+                                                                                              ]
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Botón comenzar",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Usar fondo en degradado"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color de fondo del botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Fondo en degradado",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Ángulo del degradado",
+                                                                                                                         "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color inicial del degradado"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color final del degradado"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color del texto del botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Usar fondo en degradado al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color de fondo del botón al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Fondo en degradado al pasar el cursor",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Ángulo del degradado",
+                                                                                                                         "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color inicial del degradado"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color final del degradado"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color del texto del botón al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Usar borde en el botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Ajustes del borde",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Color del borde del botón"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color del borde del botón al pasar el cursor"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Radio del borde del botón",
+                                                                                                      "description":  "Redondeo de las esquinas en unidades rem."
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Ancho del botón",
+                                                                                                      "description":  "Ancho máximo del botón Comenzar en unidades rem. Nunca supera el 100 % del espacio disponible.",
+                                                                                                      "default":  18
+                                                                                                  }
+                                                                                              ]
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Pestaña de instrucciones",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Usar fondo en degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color de fondo de la pestaña"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Fondo en degradado",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Ángulo del degradado",
+                                                                                                      "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color inicial del degradado"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color final del degradado"
+                                                                                                  }
+                                                                                              ]
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del texto de la pestaña"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Relleno del texto",
+                                                                                   "description":  "Espaciado interior del panel de contenido de la pestaña, en unidades rem.",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Superior",
+                                                                                                      "default":  1
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Derecho",
+                                                                                                      "default":  1.5
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Inferior",
+                                                                                                      "default":  1
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Izquierdo",
+                                                                                                      "default":  1.5
+                                                                                                  }
+                                                                                              ]
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde del contenido de la pestaña"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Posición del botón de la pestaña",
+                                                                                   "options":  [
+                                                                                                   {
+                                                                                                       "label":  "Izquierda"
+                                                                                                   },
+                                                                                                   {
+                                                                                                       "label":  "Centro"
+                                                                                                   },
+                                                                                                   {
+                                                                                                       "label":  "Derecha"
+                                                                                                   }
+                                                                                               ]
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Botón de la pestaña",
+                                                                                   "fields":  [
+                                                                                                  {
+                                                                                                      "label":  "Usar fondo en degradado"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color de fondo del botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Fondo en degradado",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Ángulo del degradado",
+                                                                                                                         "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color inicial del degradado"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color final del degradado"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color del texto del botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Usar fondo en degradado al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color de fondo del botón al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Fondo en degradado al pasar el cursor",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Ángulo del degradado",
+                                                                                                                         "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color inicial del degradado"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color final del degradado"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Color del texto del botón al pasar el cursor"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Usar borde en el botón"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Ajustes del borde",
+                                                                                                      "fields":  [
+                                                                                                                     {
+                                                                                                                         "label":  "Color del borde del botón"
+                                                                                                                     },
+                                                                                                                     {
+                                                                                                                         "label":  "Color del borde del botón al pasar el cursor"
+                                                                                                                     }
+                                                                                                                 ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Radio del borde del botón",
+                                                                                                      "description":  "Redondeo de las esquinas en unidades rem."
+                                                                                                  }
+                                                                                              ]
+                                                                               }
+                                                                           ]
+                                                            }
+                                                        ]
+                                         }
+                                     ]
                       },
                       {
-                        "label": "Centro"
+                          "label":  "Lista de preguntas",
+                          "entity":  "pregunta",
+                          "widgets":  [
+                                          {
+                                              "label":  "Por defecto"
+                                          },
+                                          {
+                                              "label":  "Textual"
+                                          }
+                                      ],
+                          "field":  {
+                                        "label":  "Pregunta y alternativas",
+                                        "fields":  [
+                                                       {
+                                                           "label":  "Pregunta"
+                                                       },
+                                                       {
+                                                           "label":  "Contexto (opcional)",
+                                                           "fields":  [
+                                                                          {
+                                                                              "label":  "Texto de contexto",
+                                                                              "description":  "Texto de apoyo opcional que se muestra junto a la pregunta."
+                                                                          },
+                                                                          {
+                                                                              "label":  "Imagen de contexto",
+                                                                              "fields":  [
+                                                                                             {
+                                                                                                 "label":  "Imagen",
+                                                                                                 "description":  "Imagen de apoyo opcional que se muestra junto a la pregunta."
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Desactivar zoom de imagen"
+                                                                                             }
+                                                                                         ]
+                                                                          }
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "label":  "Alternativas",
+                                                           "description":  "Si el barajado de alternativas está activo, la primera alternativa es la correcta. Si el barajado está desactivado, marque la alternativa correcta con la casilla \"Correcta\".",
+                                                           "entity":  "respuesta",
+                                                           "field":  {
+                                                                         "label":  "Alternativa",
+                                                                         "fields":  [
+                                                                                        {
+                                                                                            "label":  "Texto"
+                                                                                        },
+                                                                                        {
+                                                                                            "label":  "Correcta",
+                                                                                            "description":  "Solo aplica cuando el barajado de alternativas está desactivado."
+                                                                                        }
+                                                                                    ]
+                                                                     }
+                                                       }
+                                                   ]
+                                    }
                       },
                       {
-                        "label": "Derecha"
+                          "label":  "Retroalimentación Global",
+                          "fields":  [
+                                         {
+                                             "label":  "Color de fondo de zona de retroalimentación",
+                                             "default":  "#ffffff"
+                                         },
+                                         {
+                                             "label":  "Tamaño de letra del cuerpo del feedback",
+                                             "description":  "Tamaño de letra base del mensaje de feedback en la diapositiva de resultados (relativo a la tipografía del contenido). También se puede cambiar el tamaño por fragmento en el editor del mensaje.",
+                                             "default":  1
+                                         },
+                                         {
+                                             "widgets":  [
+                                                             {
+                                                                 "label":  "Por defecto"
+                                                             }
+                                                         ],
+                                             "label":  "Definir retroalimentación personalizada para cualquier rango de puntuación",
+                                             "description":  "Haz clic en el botón \"Añadir rango\" para añadir los rangos que necesites. Ejemplo: 0-20% Mala puntuación, 21-91% Puntuación Media, 91-100% ¡Puntuación Estupenda!",
+                                             "entity":  "rango",
+                                             "field":  {
+                                                           "fields":  [
+                                                                          {
+                                                                              "label":  "Rango de puntuación"
+                                                                          },
+                                                                          {
+
+                                                                          },
+                                                                          {
+                                                                              "label":  "Retroalimentación para el rango de puntuación definido",
+                                                                              "placeholder":  "Escribe tu retroalimentación"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Imagen de retroalimentación",
+                                                                              "description":  "Imagen opcional para este rango. El color y el formato del texto se configuran en el editor del mensaje.",
+                                                                              "fields":  [
+                                                                                             {
+                                                                                                 "label":  "Imagen de retroalimentación"
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Posición de la imagen",
+                                                                                                 "options":  [
+                                                                                                                 {
+                                                                                                                     "label":  "Encima del texto"
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "label":  "A la izquierda del texto"
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "label":  "A la derecha del texto"
+                                                                                                                 }
+                                                                                                             ]
+                                                                                             }
+                                                                                         ]
+                                                                          }
+                                                                      ]
+                                                       }
+                                         }
+                                     ]
+                      },
+                      {
+                          "label":  "Etiquetas de alternativas",
+                          "fields":  [
+                                         {
+                                             "label":  "Mostrar etiquetas en las alternativas"
+                                         },
+                                         {
+                                             "label":  "Estilo de etiqueta",
+                                             "options":  [
+                                                             {
+                                                                 "label":  "Números (1, 2, 3)"
+                                                             },
+                                                             {
+                                                                 "label":  "Letras mayúsculas (A, B, C)"
+                                                             },
+                                                             {
+                                                                 "label":  "Letras minúsculas (a, b, c)"
+                                                             },
+                                                             {
+                                                                 "label":  "Números romanos mayúsculas (I, II, III)"
+                                                             },
+                                                             {
+                                                                 "label":  "Números romanos minúsculas (i, ii, iii)"
+                                                             }
+                                                         ]
+                                         },
+                                         {
+                                             "label":  "Separador después de la etiqueta",
+                                             "options":  [
+                                                             {
+                                                                 "label":  "Punto (A.)"
+                                                             },
+                                                             {
+                                                                 "label":  "Paréntesis ((A))"
+                                                             },
+                                                             {
+                                                                 "label":  "Ninguno (A)"
+                                                             }
+                                                         ]
+                                         }
+                                     ]
+                      },
+                      {
+                          "label":  "Apariencia",
+                          "fields":  [
+                                         {
+                                             "label":  "Color de fondo del área de juego"
+                                         },
+                                         {
+                                             "label":  "Alternativas",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Disposición de alternativas",
+                                                                "description":  "Horizontal coloca cada alternativa en su propia columna (mejor con textos cortos).",
+                                                                "options":  [
+                                                                                {
+                                                                                    "label":  "Una sola columna"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Una columna por alternativa"
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Forma de alternativas",
+                                                                "description":  "Círculo funciona mejor con etiquetas cortas. Píldora y caja respetan el radio de borde configurado en alternativas.",
+                                                                "options":  [
+                                                                                {
+                                                                                    "label":  "Caja"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Píldora"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Círculo"
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Ancho máximo por alternativa",
+                                                                "description":  "Solo se usa en disposición horizontal. Limita cuánto puede crecer cada columna de alternativa."
+                                                            },
+                                                            {
+                                                                "label":  "Espacio entre alternativas",
+                                                                "description":  "Separación entre alternativas en unidades em. Aplica tanto a una sola columna como a una columna por alternativa."
+                                                            },
+                                                            {
+                                                                "label":  "Mostrar iconos de acierto o error en alternativas",
+                                                                "description":  "Muestra un icono de verificación o cruz tras responder. Desactívelo cuando los colores bastan como retroalimentación. En alternativas circulares el icono se apila arriba o abajo del texto."
+                                                            },
+                                                            {
+                                                                "label":  "Tamaño del icono de retroalimentación",
+                                                                "description":  "Tamaño relativo del icono de acierto o error en unidades em. Valores más pequeños evitan agrandar alternativas cortas."
+                                                            },
+                                                            {
+                                                                "label":  "Alineación vertical del icono de retroalimentación",
+                                                                "description":  "Posición vertical del icono de acierto o error a la derecha del texto (formas caja y píldora).",
+                                                                "options":  [
+                                                                                {
+                                                                                    "label":  "Arriba"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Centro"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Abajo"
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Posición del icono de retroalimentación (círculo)",
+                                                                "description":  "Coloca el icono de acierto o error arriba o abajo del texto en alternativas circulares.",
+                                                                "options":  [
+                                                                                {
+                                                                                    "label":  "Arriba del texto"
+                                                                                },
+                                                                                {
+                                                                                    "label":  "Abajo del texto"
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Radio de borde de alternativas",
+                                                                "description":  "Redondeo de esquinas en unidades em. Aplica a la forma caja; píldora y círculo usan su propio redondeo."
+                                                            },
+                                                            {
+                                                                "label":  "Usar borde en alternativas"
+                                                            },
+                                                            {
+                                                                "label":  "Ajustes del borde",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Grosor del borde",
+                                                                                   "description":  "Grosor en unidades em."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde al pasar el cursor"
+                                                                               }
+                                                                           ]
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Modo de color de alternativas",
+                                             "description":  "Elija si todas las alternativas comparten los mismos colores o cada posición tiene su color base.",
+                                             "options":  [
+                                                             {
+                                                                 "label":  "Colores uniformes"
+                                                             },
+                                                             {
+                                                                 "label":  "Color por posición"
+                                                             }
+                                                         ]
+                                         },
+                                         {
+                                             "label":  "Colores por posición de alternativa",
+                                             "entity":  "color de alternativa",
+                                             "field":  {
+                                                           "label":  "Color de alternativa",
+                                                           "fields":  [
+                                                                          {
+                                                                              "label":  "Usar fondo en degradado"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Color de fondo"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Fondo en degradado",
+                                                                              "fields":  [
+                                                                                             {
+                                                                                                 "label":  "Ángulo del degradado",
+                                                                                                 "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Color inicial del degradado"
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Color final del degradado"
+                                                                                             }
+                                                                                         ]
+                                                                          },
+                                                                          {
+                                                                              "label":  "Color de texto"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Usar fondo en degradado al pasar el cursor"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Color de fondo al pasar el cursor"
+                                                                          },
+                                                                          {
+                                                                              "label":  "Fondo en degradado al pasar el cursor",
+                                                                              "fields":  [
+                                                                                             {
+                                                                                                 "label":  "Ángulo del degradado",
+                                                                                                 "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Color inicial del degradado"
+                                                                                             },
+                                                                                             {
+                                                                                                 "label":  "Color final del degradado"
+                                                                                             }
+                                                                                         ]
+                                                                          },
+                                                                          {
+                                                                              "label":  "Color de texto al pasar el cursor"
+                                                                          }
+                                                                      ]
+                                                       }
+                                         },
+                                         {
+                                             "label":  "Colores de alternativas",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Usar fondo en degradado"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo de alternativas"
+                                                            },
+                                                            {
+                                                                "label":  "Fondo en degradado",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Ángulo del degradado",
+                                                                                   "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color inicial del degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color final del degradado"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Color de texto de alternativas"
+                                                            },
+                                                            {
+                                                                "label":  "Usar fondo en degradado al pasar el cursor"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo de alternativas al pasar el cursor"
+                                                            },
+                                                            {
+                                                                "label":  "Fondo en degradado al pasar el cursor",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Ángulo del degradado",
+                                                                                   "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color inicial del degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color final del degradado"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Color de texto de alternativas al pasar el cursor"
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Área de pregunta",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Color de fondo de la pregunta",
+                                                                "description":  "Dejar vacío para fondo transparente."
+                                                            },
+                                                            {
+                                                                "label":  "Relleno interno de la pregunta",
+                                                                "description":  "Relleno interno en unidades em en todos los lados."
+                                                            },
+                                                            {
+                                                                "label":  "Relleno derecho de la pregunta",
+                                                                "description":  "Espacio mínimo en el lado derecho (para el control de sonido). Usa el mayor valor entre este y el relleno de la pregunta."
+                                                            },
+                                                            {
+                                                                "label":  "Radio de borde de la pregunta",
+                                                                "description":  "Redondeo de esquinas en unidades em."
+                                                            },
+                                                            {
+                                                                "label":  "Usar borde en la pregunta"
+                                                            },
+                                                            {
+                                                                "label":  "Ajustes del borde",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Grosor del borde",
+                                                                                   "description":  "Grosor en unidades em."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde"
+                                                                               }
+                                                                           ]
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Texto",
+                                             "description":  "Colores y tamaños de letra del texto de la pregunta y del contexto.",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Color de texto de la pregunta"
+                                                            },
+                                                            {
+                                                                "label":  "Tamaño de letra de la pregunta",
+                                                                "description":  "Tamaño relativo al área de juego (em). El valor por defecto es 1."
+                                                            },
+                                                            {
+                                                                "label":  "Color de texto del contexto"
+                                                            },
+                                                            {
+                                                                "label":  "Tamaño de letra del contexto",
+                                                                "description":  "Tamaño relativo al área de juego (em). El valor por defecto es 1."
+                                                            },
+                                                            {
+                                                                "label":  "Color del prefijo de etiqueta de alternativa"
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Colores de respuesta correcta",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Usar fondo en degradado"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo de respuesta correcta"
+                                                            },
+                                                            {
+                                                                "label":  "Fondo en degradado",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Ángulo del degradado",
+                                                                                   "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color inicial del degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color final del degradado"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Color de texto de respuesta correcta"
+                                                            },
+                                                            {
+                                                                "label":  "Usar borde en respuesta correcta"
+                                                            },
+                                                            {
+                                                                "label":  "Ajustes del borde",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Grosor del borde",
+                                                                                   "description":  "Grosor en unidades em."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde"
+                                                                               }
+                                                                           ]
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Colores de respuesta incorrecta",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Usar fondo en degradado"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo de respuesta incorrecta"
+                                                            },
+                                                            {
+                                                                "label":  "Fondo en degradado",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Ángulo del degradado",
+                                                                                   "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color inicial del degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color final del degradado"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Color de texto de respuesta incorrecta"
+                                                            },
+                                                            {
+                                                                "label":  "Usar borde en respuesta incorrecta"
+                                                            },
+                                                            {
+                                                                "label":  "Ajustes del borde",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Grosor del borde",
+                                                                                   "description":  "Grosor en unidades em."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde"
+                                                                               }
+                                                                           ]
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Colores de iconos",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Color del icono de respuesta correcta",
+                                                                "description":  "Si no se define, usa el color de texto de respuesta correcta."
+                                                            },
+                                                            {
+                                                                "label":  "Color del icono de respuesta incorrecta",
+                                                                "description":  "Si no se define, usa el color de texto de respuesta incorrecta."
+                                                            },
+                                                            {
+                                                                "label":  "Color del icono en la lista de solución",
+                                                                "description":  "Marca de verificación mostrada en la vista de solución."
+                                                            },
+                                                            {
+                                                                "label":  "Color del icono de control de sonido"
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Vista de solución",
+                                             "description":  "Colores del panel de lista de soluciones abierto desde la diapositiva de resultados.",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Color de fondo de la vista de solución"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo de la cabecera de la vista de solución",
+                                                                "description":  "Si no se define, usa el color de fondo de la vista de solución."
+                                                            },
+                                                            {
+                                                                "label":  "Color del borde de la cabecera de la vista de solución"
+                                                            },
+                                                            {
+                                                                "label":  "Color del título de la vista de solución",
+                                                                "description":  "Si no se define, usa el color de texto de la pregunta."
+                                                            },
+                                                            {
+                                                                "label":  "Color de las preguntas en la vista de solución",
+                                                                "description":  "Si no se define, usa el color de texto de la pregunta."
+                                                            },
+                                                            {
+                                                                "label":  "Color de las respuestas en la vista de solución",
+                                                                "description":  "Si no se define, usa el color de texto de respuesta correcta."
+                                                            },
+                                                            {
+                                                                "label":  "Color del separador en la vista de solución",
+                                                                "description":  "Separador entre respuestas en la lista de solución."
+                                                            },
+                                                            {
+                                                                "label":  "Color del botón cerrar de la vista de solución"
+                                                            },
+                                                            {
+                                                                "label":  "Color del botón cerrar al pasar el cursor"
+                                                            },
+                                                            {
+                                                                "label":  "Color del botón cerrar al activar"
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Botones de acción (Intentar de nuevo y Mostrar solución)",
+                                             "description":  "Estilo compartido para los botones Intentar de nuevo y Mostrar solución. Los colores del borde solo aplican cuando el borde está activado.",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Usar fondo en degradado"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo del botón"
+                                                            },
+                                                            {
+                                                                "label":  "Fondo en degradado",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Ángulo del degradado",
+                                                                                   "description":  "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color inicial del degradado"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color final del degradado"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Color del texto del botón"
+                                                            },
+                                                            {
+                                                                "label":  "Color de fondo del botón al pasar el cursor"
+                                                            },
+                                                            {
+                                                                "label":  "Color del texto del botón al pasar el cursor"
+                                                            },
+                                                            {
+                                                                "label":  "Usar borde en el botón"
+                                                            },
+                                                            {
+                                                                "label":  "Ajustes del borde",
+                                                                "fields":  [
+                                                                               {
+                                                                                   "label":  "Color del borde del botón"
+                                                                               },
+                                                                               {
+                                                                                   "label":  "Color del borde del botón al pasar el cursor"
+                                                                               }
+                                                                           ]
+                                                            },
+                                                            {
+                                                                "label":  "Radio del borde del botón",
+                                                                "description":  "El valor por defecto es 2em (Joubel UI). Valores menores son más rectos; mayores, más redondeados."
+                                                            }
+                                                        ]
+                                         },
+                                         {
+                                             "label":  "Barra de desplazamiento",
+                                             "description":  "Colores de las barras de desplazamiento del área de pregunta, alternativas, panel de contexto y vista de solución.",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Ancho de la barra de desplazamiento",
+                                                                "description":  "Ancho en píxeles."
+                                                            },
+                                                            {
+                                                                "label":  "Mostrar pista de la barra de desplazamiento",
+                                                                "description":  "Si está activado, se muestra la pista detrás del control y se puede configurar su color."
+                                                            },
+                                                            {
+                                                                "label":  "Color de la pista de la barra de desplazamiento"
+                                                            },
+                                                            {
+                                                                "label":  "Color del control de la barra de desplazamiento"
+                                                            },
+                                                            {
+                                                                "label":  "Color del control al pasar el cursor"
+                                                            }
+                                                        ]
+                                         }
+                                     ]
+                      },
+                      {
+                          "label":  "Configuración del comportamiento",
+                          "fields":  [
+                                         {
+                                             "label":  "Barajar alternativas",
+                                             "description":  "Actívelo para barajar el orden de las alternativas en cada pregunta. Si está desactivado, las alternativas se muestran en el orden ingresado y debe marcarse la alternativa correcta."
+                                         },
+                                         {
+                                             "label":  "Continuar automáticamente",
+                                             "description":  "Automáticamente ir a la siguiente pregunta cuando es seleccionada alternativa. Esto necesita estar desactivado para hacer el contenido completamente accesible al usar un lector de pantalla."
+                                         },
+                                         {
+                                             "label":  "Tiempo de espera en respuestas correctas",
+                                             "description":  "Valor en milisegundos"
+                                         },
+                                         {
+                                             "label":  "Tiempo agotado en respuestas incorrectas",
+                                             "description":  "Valor en milisegundos"
+                                         },
+                                         {
+                                             "label":  "Habilitar efectos sonoros"
+                                         },
+                                         {
+                                             "label":  "Habilitar botón \"Intentar de nuevo\""
+                                         },
+                                         {
+                                             "label":  "Mostrar respuesta correcta al fallar",
+                                             "description":  "Si está activado, la alternativa correcta se revela tras una respuesta incorrecta. Si está desactivado, solo se indica si la respuesta fue correcta o incorrecta."
+                                         },
+                                         {
+                                             "label":  "Habilitar botón Mostrar solución",
+                                             "description":  "Si está activado, en la diapositiva de resultados aparece un botón que abre la lista de todas las preguntas con su respuesta correcta."
+                                         },
+                                         {
+                                             "label":  "Porcentaje aprobatorio",
+                                             "description":  "Porcentaje de la puntuación total requerido para pasar el examen."
+                                         }
+                                     ]
+                      },
+                      {
+                          "label":  "Localizar conjunto de opción única",
+                          "fields":  [
+                                         {
+                                             "label":  "Etiqueta para el botón \"Siguiente\"",
+                                             "default":  "Siguiente pregunta"
+                                         },
+                                         {
+                                             "label":  "Etiqueta para el botón \"Mostrar solución\"",
+                                             "default":  "Mostrar solución"
+                                         },
+                                         {
+                                             "label":  "Etiqueta para el botón \"Intentar de nuevo\"",
+                                             "default":  "Intentar de nuevo"
+                                         },
+                                         {
+                                             "label":  "Título para la vista mostrar solución",
+                                             "default":  "Solución"
+                                         },
+                                         {
+                                             "label":  "Texto para lectores de pantalla para respuesta correcta",
+                                             "default":  "¡Correcto!"
+                                         },
+                                         {
+                                             "label":  "Texto para lectores de pantalla para respuesta incorrecta",
+                                             "default":  "¡Incorrecto!"
+                                         },
+                                         {
+                                             "label":  "Opción debería haber sido seleccionada",
+                                             "default":  "Debería haber sido seleccionada"
+                                         },
+                                         {
+                                             "label":  "Opción NO debería haber sido seleccionada",
+                                             "default":  "NO debería haber sido seleccionada"
+                                         },
+                                         {
+                                             "label":  "Etiqueta para el botón \"silenciar\", para deshabilitar el sonido de retroalimentación",
+                                             "default":  "Silenciar sonido de retroalimentación"
+                                         },
+                                         {
+                                             "label":  "Etiqueta para el botón \"Cerrar\"",
+                                             "default":  "Cerrar"
+                                         },
+                                         {
+                                             "label":  "Texto del número de diapositiva",
+                                             "description":  "Anuncia la diapositiva actual y el número total de diapositivas, las variables son :num y :total",
+                                             "default":  "Diapositiva :num de :total"
+                                         },
+                                         {
+                                             "label":  "Representación textual de la barra de puntuación cuando se usa un lector de pantalla",
+                                             "default":  "Has conseguido :num de un total de :total puntos"
+                                         },
+                                         {
+                                             "label":  "Etiqueta para el número de pregunta en la lista de soluciones",
+                                             "description":  "Anuncia el índice de preguntas actual en la lista de soluciones, las variables son :num",
+                                             "default":  "Pregunta :num"
+                                         },
+                                         {
+                                             "label":  "Descripción para las tecnologías de asistencia del botón \"Mostrar solución\"",
+                                             "default":  "Mostrar la solución. La tarea se calificará con su solución correcta."
+                                         },
+                                         {
+                                             "label":  "Descripción para las tecnologías de asistencia del botón \"Intentar de nuevo\"",
+                                             "default":  "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+                                         }
+                                     ]
                       }
-                    ]
-                  },
-                  {
-                    "label": "Imagen de retroalimentación"
-                  },
-                  {
-                    "label": "Posición de la imagen",
-                    "options": [
-                      {
-                        "label": "Encima del texto"
-                      },
-                      {
-                        "label": "A la izquierda del texto"
-                      },
-                      {
-                        "label": "A la derecha del texto"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "label": "Etiquetas de alternativas",
-      "fields": [
-        {
-          "label": "Mostrar etiquetas en las alternativas"
-        },
-        {
-          "label": "Estilo de etiqueta",
-          "options": [
-            {
-              "label": "Números (1, 2, 3)"
-            },
-            {
-              "label": "Letras mayúsculas (A, B, C)"
-            },
-            {
-              "label": "Letras minúsculas (a, b, c)"
-            },
-            {
-              "label": "Números romanos mayúsculas (I, II, III)"
-            },
-            {
-              "label": "Números romanos minúsculas (i, ii, iii)"
-            }
-          ]
-        },
-        {
-          "label": "Separador después de la etiqueta",
-          "options": [
-            {
-              "label": "Punto (A.)"
-            },
-            {
-              "label": "Paréntesis ((A))"
-            },
-            {
-              "label": "Ninguno (A)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Apariencia",
-      "fields": [
-        {
-          "label": "Color de fondo del área de juego"
-        },
-        {
-          "label": "Alternativas",
-          "fields": [
-            {
-              "label": "Disposición de alternativas",
-              "description": "Horizontal coloca cada alternativa en su propia columna (mejor con textos cortos).",
-              "options": [
-                {
-                  "label": "Una sola columna"
-                },
-                {
-                  "label": "Una columna por alternativa"
-                }
-              ]
-            },
-            {
-              "label": "Forma de alternativas",
-              "description": "Círculo funciona mejor con etiquetas cortas. Píldora y caja respetan el radio de borde configurado en alternativas.",
-              "options": [
-                {
-                  "label": "Caja"
-                },
-                {
-                  "label": "Píldora"
-                },
-                {
-                  "label": "Círculo"
-                }
-              ]
-            },
-            {
-              "label": "Ancho máximo por alternativa",
-              "description": "Solo se usa en disposición horizontal. Limita cuánto puede crecer cada columna de alternativa."
-            },
-            {
-              "label": "Espacio entre alternativas",
-              "description": "Separación entre alternativas en unidades em. Aplica tanto a una sola columna como a una columna por alternativa."
-            },
-            {
-              "label": "Mostrar iconos de acierto o error en alternativas",
-              "description": "Muestra un icono de verificación o cruz tras responder. Desactívelo cuando los colores bastan como retroalimentación. En alternativas circulares el icono se apila arriba o abajo del texto."
-            },
-            {
-              "label": "Tamaño del icono de retroalimentación",
-              "description": "Tamaño relativo del icono de acierto o error en unidades em. Valores más pequeños evitan agrandar alternativas cortas."
-            },
-            {
-              "label": "Alineación vertical del icono de retroalimentación",
-              "description": "Posición vertical del icono de acierto o error a la derecha del texto (formas caja y píldora).",
-              "options": [
-                {
-                  "label": "Arriba"
-                },
-                {
-                  "label": "Centro"
-                },
-                {
-                  "label": "Abajo"
-                }
-              ]
-            },
-            {
-              "label": "Posición del icono de retroalimentación (círculo)",
-              "description": "Coloca el icono de acierto o error arriba o abajo del texto en alternativas circulares.",
-              "options": [
-                {
-                  "label": "Arriba del texto"
-                },
-                {
-                  "label": "Abajo del texto"
-                }
-              ]
-            },
-            {
-              "label": "Radio de borde de alternativas",
-              "description": "Redondeo de esquinas en unidades em. Aplica a la forma caja; píldora y círculo usan su propio redondeo."
-            },
-            {
-              "label": "Usar borde en alternativas"
-            },
-            {
-              "label": "Ajustes del borde",
-              "fields": [
-                {
-                  "label": "Grosor del borde",
-                  "description": "Grosor en unidades em."
-                },
-                {
-                  "label": "Color del borde"
-                },
-                {
-                  "label": "Color del borde al pasar el cursor"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "label": "Modo de color de alternativas",
-          "description": "Elija si todas las alternativas comparten los mismos colores o cada posición tiene su color base.",
-          "options": [
-            {
-              "label": "Colores uniformes"
-            },
-            {
-              "label": "Color por posición"
-            }
-          ]
-        },
-        {
-          "label": "Colores por posición de alternativa",
-          "entity": "color de alternativa",
-          "field": {
-            "label": "Color de alternativa",
-            "fields": [
-              {
-                "label": "Usar fondo en degradado"
-              },
-              {
-                "label": "Color de fondo"
-              },
-              {
-                "label": "Fondo en degradado",
-                "fields": [
-                  {
-                    "label": "Ángulo del degradado",
-                    "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                  },
-                  {
-                    "label": "Color inicial del degradado"
-                  },
-                  {
-                    "label": "Color final del degradado"
-                  }
-                ]
-              },
-              {
-                "label": "Color de texto"
-              },
-              {
-                "label": "Usar fondo en degradado al pasar el cursor"
-              },
-              {
-                "label": "Color de fondo al pasar el cursor"
-              },
-              {
-                "label": "Fondo en degradado al pasar el cursor",
-                "fields": [
-                  {
-                    "label": "Ángulo del degradado",
-                    "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                  },
-                  {
-                    "label": "Color inicial del degradado"
-                  },
-                  {
-                    "label": "Color final del degradado"
-                  }
-                ]
-              },
-              {
-                "label": "Color de texto al pasar el cursor"
-              }
-            ]
-          }
-        },
-        {
-          "label": "Colores de alternativas",
-          "fields": [
-            {
-              "label": "Usar fondo en degradado"
-            },
-            {
-              "label": "Color de fondo de alternativas"
-            },
-            {
-              "label": "Fondo en degradado",
-              "fields": [
-                {
-                  "label": "Ángulo del degradado",
-                  "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                },
-                {
-                  "label": "Color inicial del degradado"
-                },
-                {
-                  "label": "Color final del degradado"
-                }
-              ]
-            },
-            {
-              "label": "Color de texto de alternativas"
-            },
-            {
-              "label": "Usar fondo en degradado al pasar el cursor"
-            },
-            {
-              "label": "Color de fondo de alternativas al pasar el cursor"
-            },
-            {
-              "label": "Fondo en degradado al pasar el cursor",
-              "fields": [
-                {
-                  "label": "Ángulo del degradado",
-                  "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                },
-                {
-                  "label": "Color inicial del degradado"
-                },
-                {
-                  "label": "Color final del degradado"
-                }
-              ]
-            },
-            {
-              "label": "Color de texto de alternativas al pasar el cursor"
-            }
-          ]
-        },
-        {
-          "label": "Área de pregunta",
-          "fields": [
-            {
-              "label": "Color de fondo de la pregunta",
-              "description": "Dejar vacío para fondo transparente."
-            },
-            {
-              "label": "Relleno interno de la pregunta",
-              "description": "Relleno interno en unidades em en todos los lados."
-            },
-            {
-              "label": "Relleno derecho de la pregunta",
-              "description": "Espacio mínimo en el lado derecho (para el control de sonido). Usa el mayor valor entre este y el relleno de la pregunta."
-            },
-            {
-              "label": "Radio de borde de la pregunta",
-              "description": "Redondeo de esquinas en unidades em."
-            },
-            {
-              "label": "Usar borde en la pregunta"
-            },
-            {
-              "label": "Ajustes del borde",
-              "fields": [
-                {
-                  "label": "Grosor del borde",
-                  "description": "Grosor en unidades em."
-                },
-                {
-                  "label": "Color del borde"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "label": "Texto",
-          "description": "Colores y tamaños de letra del texto de la pregunta y del contexto.",
-          "fields": [
-            {
-              "label": "Color de texto de la pregunta"
-            },
-            {
-              "label": "Tamaño de letra de la pregunta",
-              "description": "Tamaño relativo al área de juego (em). El valor por defecto es 1."
-            },
-            {
-              "label": "Color de texto del contexto"
-            },
-            {
-              "label": "Tamaño de letra del contexto",
-              "description": "Tamaño relativo al área de juego (em). El valor por defecto es 1."
-            },
-            {
-              "label": "Color del prefijo de etiqueta de alternativa"
-            }
-          ]
-        },
-        {
-          "label": "Colores de respuesta correcta",
-          "fields": [
-            {
-              "label": "Usar fondo en degradado"
-            },
-            {
-              "label": "Color de fondo de respuesta correcta"
-            },
-            {
-              "label": "Fondo en degradado",
-              "fields": [
-                {
-                  "label": "Ángulo del degradado",
-                  "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                },
-                {
-                  "label": "Color inicial del degradado"
-                },
-                {
-                  "label": "Color final del degradado"
-                }
-              ]
-            },
-            {
-              "label": "Color de texto de respuesta correcta"
-            },
-            {
-              "label": "Usar borde en respuesta correcta"
-            },
-            {
-              "label": "Ajustes del borde",
-              "fields": [
-                {
-                  "label": "Grosor del borde",
-                  "description": "Grosor en unidades em."
-                },
-                {
-                  "label": "Color del borde"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "label": "Colores de respuesta incorrecta",
-          "fields": [
-            {
-              "label": "Usar fondo en degradado"
-            },
-            {
-              "label": "Color de fondo de respuesta incorrecta"
-            },
-            {
-              "label": "Fondo en degradado",
-              "fields": [
-                {
-                  "label": "Ángulo del degradado",
-                  "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                },
-                {
-                  "label": "Color inicial del degradado"
-                },
-                {
-                  "label": "Color final del degradado"
-                }
-              ]
-            },
-            {
-              "label": "Color de texto de respuesta incorrecta"
-            },
-            {
-              "label": "Usar borde en respuesta incorrecta"
-            },
-            {
-              "label": "Ajustes del borde",
-              "fields": [
-                {
-                  "label": "Grosor del borde",
-                  "description": "Grosor en unidades em."
-                },
-                {
-                  "label": "Color del borde"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "label": "Colores de iconos",
-          "fields": [
-            {
-              "label": "Color del icono de respuesta correcta",
-              "description": "Si no se define, usa el color de texto de respuesta correcta."
-            },
-            {
-              "label": "Color del icono de respuesta incorrecta",
-              "description": "Si no se define, usa el color de texto de respuesta incorrecta."
-            },
-            {
-              "label": "Color del icono en la lista de solución",
-              "description": "Marca de verificación mostrada en la vista de solución."
-            },
-            {
-              "label": "Color del icono de control de sonido"
-            }
-          ]
-        },
-        {
-          "label": "Vista de solución",
-          "description": "Colores del panel de lista de soluciones abierto desde la diapositiva de resultados.",
-          "fields": [
-            {
-              "label": "Color de fondo de la vista de solución"
-            },
-            {
-              "label": "Color de fondo de la cabecera de la vista de solución",
-              "description": "Si no se define, usa el color de fondo de la vista de solución."
-            },
-            {
-              "label": "Color del borde de la cabecera de la vista de solución"
-            },
-            {
-              "label": "Color del título de la vista de solución",
-              "description": "Si no se define, usa el color de texto de la pregunta."
-            },
-            {
-              "label": "Color de las preguntas en la vista de solución",
-              "description": "Si no se define, usa el color de texto de la pregunta."
-            },
-            {
-              "label": "Color de las respuestas en la vista de solución",
-              "description": "Si no se define, usa el color de texto de respuesta correcta."
-            },
-            {
-              "label": "Color del separador en la vista de solución",
-              "description": "Separador entre respuestas en la lista de solución."
-            },
-            {
-              "label": "Color del botón cerrar de la vista de solución"
-            },
-            {
-              "label": "Color del botón cerrar al pasar el cursor"
-            },
-            {
-              "label": "Color del botón cerrar al activar"
-            }
-          ]
-        },
-        {
-          "label": "Botones de acción (Intentar de nuevo y Mostrar solución)",
-          "description": "Estilo compartido para los botones Intentar de nuevo y Mostrar solución. Los colores del borde solo aplican cuando el borde está activado.",
-          "fields": [
-            {
-              "label": "Usar fondo en degradado"
-            },
-            {
-              "label": "Color de fondo del botón"
-            },
-            {
-              "label": "Fondo en degradado",
-              "fields": [
-                {
-                  "label": "Ángulo del degradado",
-                  "description": "Dirección en grados (0 = hacia arriba, 180 = hacia abajo)."
-                },
-                {
-                  "label": "Color inicial del degradado"
-                },
-                {
-                  "label": "Color final del degradado"
-                }
-              ]
-            },
-            {
-              "label": "Color del texto del botón"
-            },
-            {
-              "label": "Color de fondo del botón al pasar el cursor"
-            },
-            {
-              "label": "Color del texto del botón al pasar el cursor"
-            },
-            {
-              "label": "Usar borde en el botón"
-            },
-            {
-              "label": "Ajustes del borde",
-              "fields": [
-                {
-                  "label": "Color del borde del botón"
-                },
-                {
-                  "label": "Color del borde del botón al pasar el cursor"
-                }
-              ]
-            },
-            {
-              "label": "Radio del borde del botón",
-              "description": "El valor por defecto es 2em (Joubel UI). Valores menores son más rectos; mayores, más redondeados."
-            }
-          ]
-        },
-        {
-          "label": "Barra de desplazamiento",
-          "description": "Colores de las barras de desplazamiento del área de pregunta, alternativas, panel de contexto y vista de solución.",
-          "fields": [
-            {
-              "label": "Ancho de la barra de desplazamiento",
-              "description": "Ancho en píxeles."
-            },
-            {
-              "label": "Mostrar pista de la barra de desplazamiento",
-              "description": "Si está activado, se muestra la pista detrás del control y se puede configurar su color."
-            },
-            {
-              "label": "Color de la pista de la barra de desplazamiento"
-            },
-            {
-              "label": "Color del control de la barra de desplazamiento"
-            },
-            {
-              "label": "Color del control al pasar el cursor"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Configuración del comportamiento",
-      "fields": [
-        {
-          "label": "Barajar alternativas",
-          "description": "Actívelo para barajar el orden de las alternativas en cada pregunta. Si está desactivado, las alternativas se muestran en el orden ingresado y debe marcarse la alternativa correcta."
-        },
-        {
-          "label": "Continuar automáticamente",
-          "description": "Automáticamente ir a la siguiente pregunta cuando es seleccionada alternativa. Esto necesita estar desactivado para hacer el contenido completamente accesible al usar un lector de pantalla."
-        },
-        {
-          "label": "Tiempo de espera en respuestas correctas",
-          "description": "Valor en milisegundos"
-        },
-        {
-          "label": "Tiempo agotado en respuestas incorrectas",
-          "description": "Valor en milisegundos"
-        },
-        {
-          "label": "Habilitar efectos sonoros"
-        },
-        {
-          "label": "Habilitar botón \"Intentar de nuevo\""
-        },
-        {
-          "label": "Mostrar respuesta correcta al fallar",
-          "description": "Si está activado, la alternativa correcta se revela tras una respuesta incorrecta. Si está desactivado, solo se indica si la respuesta fue correcta o incorrecta."
-        },
-        {
-          "label": "Habilitar botón Mostrar solución",
-          "description": "Si está activado, en la diapositiva de resultados aparece un botón que abre la lista de todas las preguntas con su respuesta correcta."
-        },
-        {
-          "label": "Porcentaje aprobatorio",
-          "description": "Porcentaje de la puntuación total requerido para pasar el examen."
-        }
-      ]
-    },
-    {
-      "label": "Localizar conjunto de opción única",
-      "fields": [
-        {
-          "label": "Etiqueta para el botón \"Siguiente\"",
-          "default": "Siguiente pregunta"
-        },
-        {
-          "label": "Etiqueta para el botón \"Mostrar solución\"",
-          "default": "Mostrar solución"
-        },
-        {
-          "label": "Etiqueta para el botón \"Intentar de nuevo\"",
-          "default": "Intentar de nuevo"
-        },
-        {
-          "label": "Título para la vista mostrar solución",
-          "default": "Solución"
-        },
-        {
-          "label": "Texto para lectores de pantalla para respuesta correcta",
-          "default": "¡Correcto!"
-        },
-        {
-          "label": "Texto para lectores de pantalla para respuesta incorrecta",
-          "default": "¡Incorrecto!"
-        },
-        {
-          "label": "Opción debería haber sido seleccionada",
-          "default": "Debería haber sido seleccionada"
-        },
-        {
-          "label": "Opción NO debería haber sido seleccionada",
-          "default": "NO debería haber sido seleccionada"
-        },
-        {
-          "label": "Etiqueta para el botón \"silenciar\", para deshabilitar el sonido de retroalimentación",
-          "default": "Silenciar sonido de retroalimentación"
-        },
-        {
-          "label": "Etiqueta para el botón \"Cerrar\"",
-          "default": "Cerrar"
-        },
-        {
-          "label": "Texto del número de diapositiva",
-          "description": "Anuncia la diapositiva actual y el número total de diapositivas, las variables son :num y :total",
-          "default": "Diapositiva :num de :total"
-        },
-        {
-          "label": "Representación textual de la barra de puntuación cuando se usa un lector de pantalla",
-          "default": "Has conseguido :num de un total de :total puntos"
-        },
-        {
-          "label": "Etiqueta para el número de pregunta en la lista de soluciones",
-          "description": "Anuncia el índice de preguntas actual en la lista de soluciones, las variables son :num",
-          "default": "Pregunta :num"
-        },
-        {
-          "label": "Descripción para las tecnologías de asistencia del botón \"Mostrar solución\"",
-          "default": "Mostrar la solución. La tarea se calificará con su solución correcta."
-        },
-        {
-          "label": "Descripción para las tecnologías de asistencia del botón \"Intentar de nuevo\"",
-          "default": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
-        }
-      ]
-    }
-  ]
+                  ]
 }
