@@ -12,9 +12,8 @@ H5P.SingleChoiceSetCFRD.PlayArea = (function () {
   var BASE_HEIGHT = Math.round(BASE_WIDTH / ASPECT_RATIO);
   var BASE_FONT_SIZE = 16;
   var MIN_SCALE = 0.35;
-  // Allow growth above the 640px design width so text/UI scale up on large monitors.
-  // Mobile still floors at MIN_SCALE so usability does not collapse.
-  var MAX_SCALE = 1.5;
+  // Cap at 1 so large screens match Multi Choice / Blanks; authors control size via appearance.
+  var MAX_SCALE = 1;
 
   function getDesignSize() {
     return {
