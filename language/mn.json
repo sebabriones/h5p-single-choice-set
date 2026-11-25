@@ -1,6 +1,47 @@
 {
     "semantics":  [
                       {
+                          "label":  "Context mode",
+                          "description":  "Use one shared context for every question, or a different context per question.",
+                          "default":  "perQuestion",
+                          "options":  [
+                                          {
+                                              "label":  "Per question"
+                                          },
+                                          {
+                                              "label":  "General (same for all questions)"
+                                          }
+                                      ]
+                      },
+                      {
+                          "label":  "General context",
+                          "description":  "Shown beside every question. Upload the image once.",
+                          "fields":  [
+                                         {
+                                             "label":  "Context text",
+                                             "description":  "Optional supporting text shown beside every question."
+                                         },
+                                         {
+                                             "label":  "Context image",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Image",
+                                                                "description":  "Optional image shown beside every question.",
+                                                                "options":  [
+                                                                                {
+
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Disable image zooming",
+                                                                "default":  false
+                                                            }
+                                                        ]
+                                         }
+                                     ]
+                      },
+                      {
                           "label":  "Асуултуудын жагсаалт",
                           "entity":  "асуулт",
                           "widgets":  [

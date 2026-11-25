@@ -331,6 +331,47 @@
                                      ]
                       },
                       {
+                          "label":  "Modo de contexto",
+                          "description":  "Usar un contexto compartido para todas las preguntas, o un contexto distinto por pregunta.",
+                          "default":  "perQuestion",
+                          "options":  [
+                                          {
+                                              "label":  "Por pregunta"
+                                          },
+                                          {
+                                              "label":  "General (igual para todas las preguntas)"
+                                          }
+                                      ]
+                      },
+                      {
+                          "label":  "Contexto general",
+                          "description":  "Se muestra junto a cada pregunta. Sube la imagen una sola vez.",
+                          "fields":  [
+                                         {
+                                             "label":  "Texto de contexto",
+                                             "description":  "Texto de apoyo opcional mostrado junto a cada pregunta."
+                                         },
+                                         {
+                                             "label":  "Imagen de contexto",
+                                             "fields":  [
+                                                            {
+                                                                "label":  "Imagen",
+                                                                "description":  "Imagen opcional mostrada junto a cada pregunta.",
+                                                                "options":  [
+                                                                                {
+
+                                                                                }
+                                                                            ]
+                                                            },
+                                                            {
+                                                                "label":  "Desactivar zoom de imagen",
+                                                                "default":  false
+                                                            }
+                                                        ]
+                                         }
+                                     ]
+                      },
+                      {
                           "label":  "Lista de preguntas",
                           "entity":  "pregunta",
                           "widgets":  [

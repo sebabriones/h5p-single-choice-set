@@ -934,6 +934,99 @@
     ]
   },
   {
+    "name": "contextMode",
+    "type": "select",
+    "label": "Context mode",
+    "importance": "medium",
+    "description": "Use one shared context for every question, or a different context per question.",
+    "default": "perQuestion",
+    "options": [
+      {
+        "value": "perQuestion",
+        "label": "Per question"
+      },
+      {
+        "value": "general",
+        "label": "General (same for all questions)"
+      }
+    ]
+  },
+  {
+    "name": "generalContext",
+    "type": "group",
+    "label": "General context",
+    "importance": "medium",
+    "optional": true,
+    "description": "Shown beside every question. Upload the image once.",
+    "widget": "showWhen",
+    "showWhen": {
+      "rules": [
+        {
+          "field": "contextMode",
+          "equals": "general"
+        }
+      ]
+    },
+    "fields": [
+      {
+        "name": "text",
+        "type": "text",
+        "widget": "html",
+        "label": "Context text",
+        "importance": "medium",
+        "optional": true,
+        "description": "Optional supporting text shown beside every question.",
+        "tags": [
+          "p",
+          "br",
+          "strong",
+          "em",
+          "ul",
+          "ol",
+          "li",
+          "code"
+        ]
+      },
+      {
+        "name": "media",
+        "type": "group",
+        "label": "Context image",
+        "importance": "medium",
+        "optional": true,
+        "fields": [
+          {
+            "name": "type",
+            "type": "library",
+            "label": "Image",
+            "importance": "medium",
+            "options": [
+              "H5P.Image 1.1"
+            ],
+            "optional": true,
+            "description": "Optional image shown beside every question."
+          },
+          {
+            "name": "disableImageZooming",
+            "type": "boolean",
+            "label": "Disable image zooming",
+            "importance": "low",
+            "default": false,
+            "optional": true,
+            "widget": "showWhen",
+            "showWhen": {
+              "rules": [
+                {
+                  "field": "type",
+                  "equals": "H5P.Image 1.1"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "choices",
     "type": "list",
     "label": "List of questions",
@@ -979,6 +1072,15 @@
           "label": "Context (optional)",
           "importance": "low",
           "optional": true,
+          "widget": "showWhen",
+          "showWhen": {
+            "rules": [
+              {
+                "field": "../../contextMode",
+                "equals": "perQuestion"
+              }
+            ]
+          },
           "fields": [
             {
               "name": "text",

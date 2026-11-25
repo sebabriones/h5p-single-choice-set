@@ -335,6 +335,8 @@ H5P.SingleChoiceSetCFRD = (function ($, UI, Question, SingleChoice, SolutionView
     Question.call(this, 'single-choice-set');
     this.options = $.extend(true, {}, {
       choices: [],
+      contextMode: 'perQuestion',
+      generalContext: {},
       overallFeedback: [],
       appearance: {},
       alternativeLabels: {
@@ -440,9 +442,20 @@ H5P.SingleChoiceSetCFRD = (function ($, UI, Question, SingleChoice, SolutionView
       return choice !== undefined && !!choice.answers;
     });
 
+    var contextMode = this.options.contextMode || 'perQuestion';
+    var generalContext = this.options.generalContext || {};
+
     for (var i = 0; i < this.options.choices.length; i++) {
+      var choiceParams = this.options.choices[i];
+      if (contextMode === 'general') {
+        // Shared context for every slide; keep stored per-question context untouched.
+        choiceParams = $.extend(true, {}, choiceParams, {
+          context: generalContext
+        });
+      }
+
       var choice = new SingleChoice(
-        this.options.choices[i],
+        choiceParams,
         i,
         this.contentId,
         this.options.behaviour.autoContinue,
