@@ -15,6 +15,8 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
     contextText: '#555555',
     questionFontSize: 1,
     contextFontSize: 1,
+    contextTextPaddingX: 0,
+    contextMediaPaddingX: 0,
     labelPrefixText: '#333333',
     correctBackground: '#9dd8bb',
     correctText: '#255c41',
@@ -106,7 +108,9 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
     questionBorderRadius: '--sc-question-border-radius',
     alternativeBorderRadius: '--sc-alternative-border-radius',
     questionFontSize: '--sc-question-font-size',
-    contextFontSize: '--sc-context-font-size'
+    contextFontSize: '--sc-context-font-size',
+    contextTextPaddingX: '--sc-context-text-padding-x',
+    contextMediaPaddingX: '--sc-context-media-padding-x'
   };
 
   var CSS_PX_VAR_KEYS = {
@@ -325,6 +329,23 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
   }
 
   /**
+   * Prefer primary when set; otherwise use legacy fallback (keeps old content working).
+   *
+   * @param {*} primary
+   * @param {*} fallback
+   * @returns {*}
+   */
+  function pickValue(primary, fallback) {
+    if (primary !== undefined && primary !== null && primary !== '') {
+      return primary;
+    }
+    if (fallback !== undefined && fallback !== null && fallback !== '') {
+      return fallback;
+    }
+    return primary !== undefined && primary !== null ? primary : fallback;
+  }
+
+  /**
    * @param {Object} [appearance]
    * @returns {Object}
    */
@@ -332,6 +353,7 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
     var alt = (appearance && appearance.alternativeColors) || {};
     var altStyle = resolveAlternativeStyleSource(appearance);
     var text = (appearance && appearance.textColors) || {};
+    var context = (appearance && appearance.contextAppearance) || {};
     var correct = (appearance && appearance.correctColors) || {};
     var wrong = (appearance && appearance.wrongColors) || {};
     var icons = (appearance && appearance.iconColors) || {};
@@ -355,9 +377,11 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
       alternativeHoverText: alt.hoverText,
       alternativeBorderRadius: altStyle.borderRadius,
       questionText: text.question,
-      contextText: text.context,
+      contextText: pickValue(context.textColor, text.context),
       questionFontSize: text.questionFontSize,
-      contextFontSize: text.contextFontSize,
+      contextFontSize: pickValue(context.fontSize, text.contextFontSize),
+      contextTextPaddingX: pickValue(context.textPaddingX, text.contextTextPaddingX),
+      contextMediaPaddingX: pickValue(context.mediaPaddingX, text.contextMediaPaddingX),
       labelPrefixText: text.labelPrefix,
       questionBackground: questionArea.background,
       questionPadding: questionArea.padding,

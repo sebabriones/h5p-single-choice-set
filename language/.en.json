@@ -1,1204 +1,1212 @@
 {
-    "semantics":  [
-                      {
-                          "label":  "Instructions",
-                          "fields":  [
-                                         {
-                                             "label":  "Show instructions"
-                                         },
-                                         {
-                                             "label":  "Instructions text"
-                                         },
-                                         {
-                                             "label":  "Display mode",
-                                             "options":  [
-                                                             {
-                                                                 "label":  "Intro only"
-                                                             },
-                                                             {
-                                                                 "label":  "Tab only"
-                                                             },
-                                                             {
-                                                                 "label":  "Intro and tab"
-                                                             }
-                                                         ]
-                                         },
-                                         {
-                                             "label":  "Intro button label",
-                                             "default":  "Start"
-                                         },
-                                         {
-                                             "label":  "Tab button label (closed)",
-                                             "description":  "Shown when the instructions tab is collapsed.",
-                                             "default":  "Instructions"
-                                         },
-                                         {
-                                             "label":  "Tab button label (open)",
-                                             "description":  "Shown when the instructions tab is expanded. If empty, reuses the closed label.",
-                                             "default":  "Hide"
-                                         },
-                                         {
-                                             "label":  "Collapse tab on load"
-                                         },
-                                         {
-                                             "label":  "Animation",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Intro curtain duration",
-                                                                "description":  "Opening/closing speed for the intro curtain in milliseconds."
-                                                            },
-                                                            {
-                                                                "label":  "Tab open/close duration",
-                                                                "description":  "Opening/closing speed for the instructions tab in milliseconds."
-                                                            },
-                                                            {
-                                                                "label":  "Tab closed extra offset",
-                                                                "description":  "Extra offset (in px) applied when the tab is closed. 0 keeps it flush; higher values hide it more."
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Instructions appearance",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Intro window",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Use gradient background",
-                                                                                   "default":  false
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Intro background color",
-                                                                                   "default":  "#f5f5f5"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient background",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Gradient angle",
-                                                                                                      "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                      "default":  180
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient start color",
-                                                                                                      "default":  "#f5f5f5"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient end color",
-                                                                                                      "default":  "#f5f5f5"
-                                                                                                  }
-                                                                                              ]
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Intro text color",
-                                                                                   "default":  "#333333"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Text padding",
-                                                                                   "description":  "Inner spacing around the intro text and start button, in rem.",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Top",
-                                                                                                      "default":  2
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Right",
-                                                                                                      "default":  2
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Bottom",
-                                                                                                      "default":  2
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Left",
-                                                                                                      "default":  2
-                                                                                                  }
-                                                                                              ]
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Start button",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Use gradient background",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button background color",
-                                                                                                      "default":  "#1a73d9"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient background",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient angle",
-                                                                                                                         "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                                         "default":  180
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient start color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient end color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button text color",
-                                                                                                      "default":  "#ffffff"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Use gradient background on hover",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button hover background color",
-                                                                                                      "default":  "#1356a3"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Hover gradient background",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient angle",
-                                                                                                                         "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                                         "default":  180
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient start color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient end color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button hover text color",
-                                                                                                      "default":  "#ffffff"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Use button border",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Border settings",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Button border color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Button hover border color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button border radius",
-                                                                                                      "description":  "Corner roundness in rem units.",
-                                                                                                      "default":  0
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button width",
-                                                                                                      "description":  "Maximum width of the Start button in rem. The button never exceeds 100% of the available space.",
-                                                                                                      "default":  18
-                                                                                                  }
-                                                                                              ]
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Instructions tab",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Use gradient background",
-                                                                                   "default":  false
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Tab background color",
-                                                                                   "default":  "#f5f5f5"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient background",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Gradient angle",
-                                                                                                      "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                      "default":  180
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient start color",
-                                                                                                      "default":  "#f5f5f5"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient end color",
-                                                                                                      "default":  "#f5f5f5"
-                                                                                                  }
-                                                                                              ]
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Tab text color",
-                                                                                   "default":  "#333333"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Text padding",
-                                                                                   "description":  "Inner spacing of the tab content panel, in rem.",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Top",
-                                                                                                      "default":  1
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Right",
-                                                                                                      "default":  1.5
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Bottom",
-                                                                                                      "default":  1
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Left",
-                                                                                                      "default":  1.5
-                                                                                                  }
-                                                                                              ]
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Tab content border color",
-                                                                                   "default":  "#dbe2e8"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Tab button position",
-                                                                                   "default":  "left",
-                                                                                   "options":  [
-                                                                                                   {
-                                                                                                       "label":  "Left"
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "label":  "Center"
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "label":  "Right"
-                                                                                                   }
-                                                                                               ]
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Tab button",
-                                                                                   "fields":  [
-                                                                                                  {
-                                                                                                      "label":  "Use gradient background",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button background color",
-                                                                                                      "default":  "#1a73d9"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Gradient background",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient angle",
-                                                                                                                         "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                                         "default":  180
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient start color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient end color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button text color",
-                                                                                                      "default":  "#ffffff"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Use gradient background on hover",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button hover background color",
-                                                                                                      "default":  "#1356a3"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Hover gradient background",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient angle",
-                                                                                                                         "description":  "Direction in degrees (0 = upward, 180 = downward).",
-                                                                                                                         "default":  180
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient start color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Gradient end color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button hover text color",
-                                                                                                      "default":  "#ffffff"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Use button border",
-                                                                                                      "default":  false
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Border settings",
-                                                                                                      "fields":  [
-                                                                                                                     {
-                                                                                                                         "label":  "Button border color",
-                                                                                                                         "default":  "#1a73d9"
-                                                                                                                     },
-                                                                                                                     {
-                                                                                                                         "label":  "Button hover border color",
-                                                                                                                         "default":  "#1356a3"
-                                                                                                                     }
-                                                                                                                 ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "label":  "Button border radius",
-                                                                                                      "description":  "Corner roundness in rem units.",
-                                                                                                      "default":  0
-                                                                                                  }
-                                                                                              ]
-                                                                               }
-                                                                           ]
-                                                            }
-                                                        ]
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "Context mode",
-                          "description":  "Use one shared context for every question, or a different context per question.",
-                          "default":  "perQuestion",
-                          "options":  [
-                                          {
-                                              "label":  "Per question"
-                                          },
-                                          {
-                                              "label":  "General (same for all questions)"
-                                          }
-                                      ]
-                      },
-                      {
-                          "label":  "General context",
-                          "description":  "Shown beside every question. Upload the image once.",
-                          "fields":  [
-                                         {
-                                             "label":  "Context text",
-                                             "description":  "Optional supporting text shown beside every question."
-                                         },
-                                         {
-                                             "label":  "Context image",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Image",
-                                                                "description":  "Optional image shown beside every question.",
-                                                                "options":  [
-                                                                                {
-
-                                                                                }
-                                                                            ]
-                                                            },
-                                                            {
-                                                                "label":  "Disable image zooming",
-                                                                "default":  false
-                                                            }
-                                                        ]
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "List of questions",
-                          "entity":  "question",
-                          "widgets":  [
-                                          {
-                                              "label":  "Default"
-                                          },
-                                          {
-                                              "label":  "Textual"
-                                          }
-                                      ],
-                          "field":  {
-                                        "label":  "Question \u0026amp; alternatives",
-                                        "fields":  [
-                                                       {
-                                                           "label":  "Question"
-                                                       },
-                                                       {
-                                                           "label":  "Context (optional)",
-                                                           "fields":  [
-                                                                          {
-                                                                              "label":  "Context text",
-                                                                              "description":  "Optional supporting text shown beside the question."
-                                                                          },
-                                                                          {
-                                                                              "label":  "Context image",
-                                                                              "fields":  [
-                                                                                             {
-                                                                                                 "label":  "Image",
-                                                                                                 "description":  "Optional image shown beside the question.",
-                                                                                                 "options":  [
-                                                                                                                 {
-
-                                                                                                                 }
-                                                                                                             ]
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Disable image zooming",
-                                                                                                 "default":  false
-                                                                                             }
-                                                                                         ]
-                                                                          }
-                                                                      ]
-                                                       },
-                                                       {
-                                                           "label":  "Alternatives",
-                                                           "description":  "If alternative shuffling is enabled, the first alternative is the correct one. If shuffling is disabled, mark the correct alternative using the \"Correct\" checkbox.",
-                                                           "entity":  "answer",
-                                                           "field":  {
-                                                                         "label":  "Alternative",
-                                                                         "fields":  [
-                                                                                        {
-                                                                                            "label":  "Text"
-                                                                                        },
-                                                                                        {
-                                                                                            "label":  "Correct",
-                                                                                            "description":  "Only applies when alternative shuffling is disabled."
-                                                                                        }
-                                                                                    ]
-                                                                     }
-                                                       }
-                                                   ]
+    "semantics": [
+        {
+            "label": "Instructions",
+            "fields": [
+                {
+                    "label": "Show instructions"
+                },
+                {
+                    "label": "Instructions text"
+                },
+                {
+                    "label": "Display mode",
+                    "options": [
+                        {
+                            "label": "Intro only"
+                        },
+                        {
+                            "label": "Tab only"
+                        },
+                        {
+                            "label": "Intro and tab"
+                        }
+                    ]
+                },
+                {
+                    "label": "Intro button label",
+                    "default": "Start"
+                },
+                {
+                    "label": "Tab button label (closed)",
+                    "description": "Shown when the instructions tab is collapsed.",
+                    "default": "Instructions"
+                },
+                {
+                    "label": "Tab button label (open)",
+                    "description": "Shown when the instructions tab is expanded. If empty, reuses the closed label.",
+                    "default": "Hide"
+                },
+                {
+                    "label": "Collapse tab on load"
+                },
+                {
+                    "label": "Animation",
+                    "fields": [
+                        {
+                            "label": "Intro curtain duration",
+                            "description": "Opening/closing speed for the intro curtain in milliseconds."
+                        },
+                        {
+                            "label": "Tab open/close duration",
+                            "description": "Opening/closing speed for the instructions tab in milliseconds."
+                        },
+                        {
+                            "label": "Tab closed extra offset",
+                            "description": "Extra offset (in px) applied when the tab is closed. 0 keeps it flush; higher values hide it more."
+                        }
+                    ]
+                },
+                {
+                    "label": "Instructions appearance",
+                    "fields": [
+                        {
+                            "label": "Intro window",
+                            "fields": [
+                                {
+                                    "label": "Use gradient background",
+                                    "default": false
+                                },
+                                {
+                                    "label": "Intro background color",
+                                    "default": "#f5f5f5"
+                                },
+                                {
+                                    "label": "Gradient background",
+                                    "fields": [
+                                        {
+                                            "label": "Gradient angle",
+                                            "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                            "default": 180
+                                        },
+                                        {
+                                            "label": "Gradient start color",
+                                            "default": "#f5f5f5"
+                                        },
+                                        {
+                                            "label": "Gradient end color",
+                                            "default": "#f5f5f5"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "label": "Intro text color",
+                                    "default": "#333333"
+                                },
+                                {
+                                    "label": "Text padding",
+                                    "description": "Inner spacing around the intro text and start button, in rem.",
+                                    "fields": [
+                                        {
+                                            "label": "Top",
+                                            "default": 2
+                                        },
+                                        {
+                                            "label": "Right",
+                                            "default": 2
+                                        },
+                                        {
+                                            "label": "Bottom",
+                                            "default": 2
+                                        },
+                                        {
+                                            "label": "Left",
+                                            "default": 2
+                                        }
+                                    ]
+                                },
+                                {
+                                    "label": "Start button",
+                                    "fields": [
+                                        {
+                                            "label": "Use gradient background",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Button background color",
+                                            "default": "#1a73d9"
+                                        },
+                                        {
+                                            "label": "Gradient background",
+                                            "fields": [
+                                                {
+                                                    "label": "Gradient angle",
+                                                    "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                                    "default": 180
+                                                },
+                                                {
+                                                    "label": "Gradient start color",
+                                                    "default": "#1a73d9"
+                                                },
+                                                {
+                                                    "label": "Gradient end color",
+                                                    "default": "#1a73d9"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button text color",
+                                            "default": "#ffffff"
+                                        },
+                                        {
+                                            "label": "Use gradient background on hover",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Button hover background color",
+                                            "default": "#1356a3"
+                                        },
+                                        {
+                                            "label": "Hover gradient background",
+                                            "fields": [
+                                                {
+                                                    "label": "Gradient angle",
+                                                    "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                                    "default": 180
+                                                },
+                                                {
+                                                    "label": "Gradient start color",
+                                                    "default": "#1356a3"
+                                                },
+                                                {
+                                                    "label": "Gradient end color",
+                                                    "default": "#1356a3"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button hover text color",
+                                            "default": "#ffffff"
+                                        },
+                                        {
+                                            "label": "Use button border",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Border settings",
+                                            "fields": [
+                                                {
+                                                    "label": "Button border color",
+                                                    "default": "#1a73d9"
+                                                },
+                                                {
+                                                    "label": "Button hover border color",
+                                                    "default": "#1356a3"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button border radius",
+                                            "description": "Corner roundness in rem units.",
+                                            "default": 0
+                                        },
+                                        {
+                                            "label": "Button width",
+                                            "description": "Maximum width of the Start button in rem. The button never exceeds 100% of the available space.",
+                                            "default": 18
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Instructions tab",
+                            "fields": [
+                                {
+                                    "label": "Use gradient background",
+                                    "default": false
+                                },
+                                {
+                                    "label": "Tab background color",
+                                    "default": "#f5f5f5"
+                                },
+                                {
+                                    "label": "Gradient background",
+                                    "fields": [
+                                        {
+                                            "label": "Gradient angle",
+                                            "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                            "default": 180
+                                        },
+                                        {
+                                            "label": "Gradient start color",
+                                            "default": "#f5f5f5"
+                                        },
+                                        {
+                                            "label": "Gradient end color",
+                                            "default": "#f5f5f5"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "label": "Tab text color",
+                                    "default": "#333333"
+                                },
+                                {
+                                    "label": "Text padding",
+                                    "description": "Inner spacing of the tab content panel, in rem.",
+                                    "fields": [
+                                        {
+                                            "label": "Top",
+                                            "default": 1
+                                        },
+                                        {
+                                            "label": "Right",
+                                            "default": 1.5
+                                        },
+                                        {
+                                            "label": "Bottom",
+                                            "default": 1
+                                        },
+                                        {
+                                            "label": "Left",
+                                            "default": 1.5
+                                        }
+                                    ]
+                                },
+                                {
+                                    "label": "Tab content border color",
+                                    "default": "#dbe2e8"
+                                },
+                                {
+                                    "label": "Tab button position",
+                                    "default": "left",
+                                    "options": [
+                                        {
+                                            "label": "Left"
+                                        },
+                                        {
+                                            "label": "Center"
+                                        },
+                                        {
+                                            "label": "Right"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "label": "Tab button",
+                                    "fields": [
+                                        {
+                                            "label": "Use gradient background",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Button background color",
+                                            "default": "#1a73d9"
+                                        },
+                                        {
+                                            "label": "Gradient background",
+                                            "fields": [
+                                                {
+                                                    "label": "Gradient angle",
+                                                    "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                                    "default": 180
+                                                },
+                                                {
+                                                    "label": "Gradient start color",
+                                                    "default": "#1a73d9"
+                                                },
+                                                {
+                                                    "label": "Gradient end color",
+                                                    "default": "#1a73d9"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button text color",
+                                            "default": "#ffffff"
+                                        },
+                                        {
+                                            "label": "Use gradient background on hover",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Button hover background color",
+                                            "default": "#1356a3"
+                                        },
+                                        {
+                                            "label": "Hover gradient background",
+                                            "fields": [
+                                                {
+                                                    "label": "Gradient angle",
+                                                    "description": "Direction in degrees (0 = upward, 180 = downward).",
+                                                    "default": 180
+                                                },
+                                                {
+                                                    "label": "Gradient start color",
+                                                    "default": "#1356a3"
+                                                },
+                                                {
+                                                    "label": "Gradient end color",
+                                                    "default": "#1356a3"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button hover text color",
+                                            "default": "#ffffff"
+                                        },
+                                        {
+                                            "label": "Use button border",
+                                            "default": false
+                                        },
+                                        {
+                                            "label": "Border settings",
+                                            "fields": [
+                                                {
+                                                    "label": "Button border color",
+                                                    "default": "#1a73d9"
+                                                },
+                                                {
+                                                    "label": "Button hover border color",
+                                                    "default": "#1356a3"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "label": "Button border radius",
+                                            "description": "Corner roundness in rem units.",
+                                            "default": 0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Context mode",
+            "description": "Use one shared context for every question, or a different context per question.",
+            "default": "perQuestion",
+            "options": [
+                {
+                    "label": "Per question"
+                },
+                {
+                    "label": "General (same for all questions)"
+                }
+            ]
+        },
+        {
+            "label": "General context",
+            "description": "Shown beside every question. Upload the image once.",
+            "fields": [
+                {
+                    "label": "Context text",
+                    "description": "Optional supporting text shown beside every question."
+                },
+                {
+                    "label": "Context image",
+                    "fields": [
+                        {
+                            "label": "Image",
+                            "description": "Optional image shown beside every question.",
+                            "options": [
+                                {}
+                            ]
+                        },
+                        {
+                            "label": "Disable image zooming",
+                            "default": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "List of questions",
+            "entity": "question",
+            "widgets": [
+                {
+                    "label": "Default"
+                },
+                {
+                    "label": "Textual"
+                }
+            ],
+            "field": {
+                "label": "Question &amp; alternatives",
+                "fields": [
+                    {
+                        "label": "Question"
+                    },
+                    {
+                        "label": "Context (optional)",
+                        "fields": [
+                            {
+                                "label": "Context text",
+                                "description": "Optional supporting text shown beside the question."
+                            },
+                            {
+                                "label": "Context image",
+                                "fields": [
+                                    {
+                                        "label": "Image",
+                                        "description": "Optional image shown beside the question.",
+                                        "options": [
+                                            {}
+                                        ]
+                                    },
+                                    {
+                                        "label": "Disable image zooming",
+                                        "default": false
                                     }
-                      },
-                      {
-                          "label":  "Overall Feedback",
-                          "fields":  [
-                                         {
-                                             "label":  "Popup background color",
-                                             "default":  "#ffffff"
-                                         },
-                                         {
-                                             "label":  "Feedback body font size",
-                                             "description":  "Base font size of the feedback message on the results slide (relative to the content font). Per-fragment sizes can also be set in the feedback editor.",
-                                             "default":  1
-                                         },
-                                         {
-                                             "widgets":  [
-                                                             {
-                                                                 "label":  "Default"
-                                                             }
-                                                         ],
-                                             "label":  "Define custom feedback for any score range",
-                                             "description":  "Click the \"Add range\" button to add as many ranges as you need. Example: 0-20% Bad score, 21-91% Average Score, 91-100% Great Score!",
-                                             "entity":  "range",
-                                             "field":  {
-                                                           "fields":  [
-                                                                          {
-                                                                              "label":  "Score Range"
-                                                                          },
-                                                                          {
-
-                                                                          },
-                                                                          {
-                                                                              "label":  "Feedback for defined score range",
-                                                                              "placeholder":  "Fill in the feedback"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Feedback image",
-                                                                              "description":  "Optional image for this score range. Text color and formatting are set in the feedback message editor.",
-                                                                              "fields":  [
-                                                                                             {
-                                                                                                 "label":  "Feedback image"
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Image position",
-                                                                                                 "options":  [
-                                                                                                                 {
-                                                                                                                     "label":  "Above text"
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "label":  "Left of text"
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "label":  "Right of text"
-                                                                                                                 }
-                                                                                                             ]
-                                                                                             }
-                                                                                         ]
-                                                                          }
-                                                                      ]
-                                                       }
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "Alternative labels",
-                          "fields":  [
-                                         {
-                                             "label":  "Show labels on alternatives",
-                                             "default":  false
-                                         },
-                                         {
-                                             "label":  "Label style",
-                                             "default":  "uppercase",
-                                             "options":  [
-                                                             {
-                                                                 "label":  "Numbers (1, 2, 3)"
-                                                             },
-                                                             {
-                                                                 "label":  "Uppercase letters (A, B, C)"
-                                                             },
-                                                             {
-                                                                 "label":  "Lowercase letters (a, b, c)"
-                                                             },
-                                                             {
-                                                                 "label":  "Uppercase Roman numerals (I, II, III)"
-                                                             },
-                                                             {
-                                                                 "label":  "Lowercase Roman numerals (i, ii, iii)"
-                                                             }
-                                                         ]
-                                         },
-                                         {
-                                             "label":  "Separator after label",
-                                             "default":  "period",
-                                             "options":  [
-                                                             {
-                                                                 "label":  "Period (A.)"
-                                                             },
-                                                             {
-                                                                 "label":  "Parenthesis ((A))"
-                                                             },
-                                                             {
-                                                                 "label":  "None (A)"
-                                                             }
-                                                         ]
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "Appearance",
-                          "fields":  [
-                                         {
-                                             "label":  "Play area background color"
-                                         },
-                                         {
-                                             "label":  "Alternatives",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Alternatives layout",
-                                                                "description":  "Horizontal places each alternative in its own column (best with short text).",
-                                                                "options":  [
-                                                                                {
-                                                                                    "label":  "Single column"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "One column per alternative"
-                                                                                }
-                                                                            ]
-                                                            },
-                                                            {
-                                                                "label":  "Alternative shape",
-                                                                "description":  "Circle works best with short labels. Pill and box respect the alternative border radius setting.",
-                                                                "options":  [
-                                                                                {
-                                                                                    "label":  "Box"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "Pill"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "Circle"
-                                                                                }
-                                                                            ]
-                                                            },
-                                                            {
-                                                                "label":  "Maximum width per alternative",
-                                                                "description":  "Only used in horizontal layout. Limits how wide each alternative column can grow."
-                                                            },
-                                                            {
-                                                                "label":  "Space between alternatives",
-                                                                "description":  "Gap between alternatives in em units. Applies to both single-column and multi-column layouts."
-                                                            },
-                                                            {
-                                                                "label":  "Show correct/wrong icons on alternatives",
-                                                                "description":  "Displays a check or cross icon after answering. Turn off when colors alone are enough feedback. For circular alternatives the icon stacks above or below the text."
-                                                            },
-                                                            {
-                                                                "label":  "Feedback icon size",
-                                                                "description":  "Relative size of the correct/wrong icon in em units. Smaller values avoid growing short alternatives."
-                                                            },
-                                                            {
-                                                                "label":  "Feedback icon vertical alignment",
-                                                                "description":  "Vertical position of the correct/wrong icon to the right of the text (box and pill shapes).",
-                                                                "options":  [
-                                                                                {
-                                                                                    "label":  "Top"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "Center"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "Bottom"
-                                                                                }
-                                                                            ]
-                                                            },
-                                                            {
-                                                                "label":  "Feedback icon position (circle)",
-                                                                "description":  "Places the correct/wrong icon above or below the text inside circular alternatives.",
-                                                                "options":  [
-                                                                                {
-                                                                                    "label":  "Above text"
-                                                                                },
-                                                                                {
-                                                                                    "label":  "Below text"
-                                                                                }
-                                                                            ]
-                                                            },
-                                                            {
-                                                                "label":  "Alternative border radius",
-                                                                "description":  "Corner roundness in em units. Applies to box shape; pill and circle use their own rounding."
-                                                            },
-                                                            {
-                                                                "label":  "Use alternative border"
-                                                            },
-                                                            {
-                                                                "label":  "Border settings",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Border width",
-                                                                                   "description":  "Thickness in em units."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Border color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Hover border color"
-                                                                               }
-                                                                           ]
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Alternative color mode",
-                                             "description":  "Choose whether all alternatives share the same colors or each position has its own base color.",
-                                             "options":  [
-                                                             {
-                                                                 "label":  "Uniform colors"
-                                                             },
-                                                             {
-                                                                 "label":  "Color per position"
-                                                             }
-                                                         ]
-                                         },
-                                         {
-                                             "label":  "Alternative colors by position",
-                                             "entity":  "alternative color",
-                                             "field":  {
-                                                           "label":  "Alternative color",
-                                                           "fields":  [
-                                                                          {
-                                                                              "label":  "Use gradient background"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Background color"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Gradient background",
-                                                                              "fields":  [
-                                                                                             {
-                                                                                                 "label":  "Gradient angle",
-                                                                                                 "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Gradient start color"
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Gradient end color"
-                                                                                             }
-                                                                                         ]
-                                                                          },
-                                                                          {
-                                                                              "label":  "Text color"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Use gradient background on hover"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Hover background color"
-                                                                          },
-                                                                          {
-                                                                              "label":  "Hover gradient background",
-                                                                              "fields":  [
-                                                                                             {
-                                                                                                 "label":  "Gradient angle",
-                                                                                                 "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Gradient start color"
-                                                                                             },
-                                                                                             {
-                                                                                                 "label":  "Gradient end color"
-                                                                                             }
-                                                                                         ]
-                                                                          },
-                                                                          {
-                                                                              "label":  "Hover text color"
-                                                                          }
-                                                                      ]
-                                                       }
-                                         },
-                                         {
-                                             "label":  "Alternative colors",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Use gradient background"
-                                                            },
-                                                            {
-                                                                "label":  "Alternative background color"
-                                                            },
-                                                            {
-                                                                "label":  "Gradient background",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Gradient angle",
-                                                                                   "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient start color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient end color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Alternative text color"
-                                                            },
-                                                            {
-                                                                "label":  "Use gradient background on hover"
-                                                            },
-                                                            {
-                                                                "label":  "Alternative hover background color"
-                                                            },
-                                                            {
-                                                                "label":  "Hover gradient background",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Gradient angle",
-                                                                                   "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient start color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient end color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Alternative hover text color"
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Question area",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Question background color",
-                                                                "description":  "Leave empty for a transparent background."
-                                                            },
-                                                            {
-                                                                "label":  "Question padding",
-                                                                "description":  "Inner padding in em units on all sides."
-                                                            },
-                                                            {
-                                                                "label":  "Question right padding",
-                                                                "description":  "Minimum space on the right side (for the sound control). Uses the larger value between this and question padding."
-                                                            },
-                                                            {
-                                                                "label":  "Question border radius",
-                                                                "description":  "Corner roundness in em units."
-                                                            },
-                                                            {
-                                                                "label":  "Use question border"
-                                                            },
-                                                            {
-                                                                "label":  "Border settings",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Border width",
-                                                                                   "description":  "Thickness in em units."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Border color"
-                                                                               }
-                                                                           ]
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Text",
-                                             "description":  "Colors and font sizes for question and context text.",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Question text color"
-                                                            },
-                                                            {
-                                                                "label":  "Question font size",
-                                                                "description":  "Text size relative to the play area (em). Default is 1."
-                                                            },
-                                                            {
-                                                                "label":  "Context text color"
-                                                            },
-                                                            {
-                                                                "label":  "Context font size",
-                                                                "description":  "Text size relative to the play area (em). Default is 1."
-                                                            },
-                                                            {
-                                                                "label":  "Alternative label prefix color"
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Correct answer colors",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Use gradient background"
-                                                            },
-                                                            {
-                                                                "label":  "Correct answer background color"
-                                                            },
-                                                            {
-                                                                "label":  "Gradient background",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Gradient angle",
-                                                                                   "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient start color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient end color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Correct answer text color"
-                                                            },
-                                                            {
-                                                                "label":  "Use correct answer border"
-                                                            },
-                                                            {
-                                                                "label":  "Border settings",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Border width",
-                                                                                   "description":  "Thickness in em units."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Border color"
-                                                                               }
-                                                                           ]
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Wrong answer colors",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Use gradient background"
-                                                            },
-                                                            {
-                                                                "label":  "Wrong answer background color"
-                                                            },
-                                                            {
-                                                                "label":  "Gradient background",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Gradient angle",
-                                                                                   "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient start color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient end color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Wrong answer text color"
-                                                            },
-                                                            {
-                                                                "label":  "Use wrong answer border"
-                                                            },
-                                                            {
-                                                                "label":  "Border settings",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Border width",
-                                                                                   "description":  "Thickness in em units."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Border color"
-                                                                               }
-                                                                           ]
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Icon colors",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Correct answer icon color",
-                                                                "description":  "Defaults to the correct answer text color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Wrong answer icon color",
-                                                                "description":  "Defaults to the wrong answer text color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Solution list icon color",
-                                                                "description":  "Checkmark shown in the solution view."
-                                                            },
-                                                            {
-                                                                "label":  "Sound control icon color"
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Solution view",
-                                             "description":  "Colors for the solution list overlay opened from the results slide.",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Solution view background color"
-                                                            },
-                                                            {
-                                                                "label":  "Solution view header background color",
-                                                                "description":  "Defaults to the solution view background color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Solution view header border color"
-                                                            },
-                                                            {
-                                                                "label":  "Solution view title color",
-                                                                "description":  "Defaults to the question text color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Solution view question color",
-                                                                "description":  "Defaults to the question text color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Solution view answer color",
-                                                                "description":  "Defaults to the correct answer text color when not set."
-                                                            },
-                                                            {
-                                                                "label":  "Solution view divider color",
-                                                                "description":  "Separator between answers in the solution list."
-                                                            },
-                                                            {
-                                                                "label":  "Solution view close button color"
-                                                            },
-                                                            {
-                                                                "label":  "Solution view close button hover color"
-                                                            },
-                                                            {
-                                                                "label":  "Solution view close button active color"
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Action buttons (Retry and Show solution)",
-                                             "description":  "Shared style for Try again and Show solution buttons. Border colors apply only when border is enabled.",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Use gradient background"
-                                                            },
-                                                            {
-                                                                "label":  "Button background color"
-                                                            },
-                                                            {
-                                                                "label":  "Gradient background",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Gradient angle",
-                                                                                   "description":  "Direction in degrees (0 = upward, 180 = downward)."
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient start color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Gradient end color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Button text color"
-                                                            },
-                                                            {
-                                                                "label":  "Button hover background color"
-                                                            },
-                                                            {
-                                                                "label":  "Button hover text color"
-                                                            },
-                                                            {
-                                                                "label":  "Use button border"
-                                                            },
-                                                            {
-                                                                "label":  "Border settings",
-                                                                "fields":  [
-                                                                               {
-                                                                                   "label":  "Button border color"
-                                                                               },
-                                                                               {
-                                                                                   "label":  "Button hover border color"
-                                                                               }
-                                                                           ]
-                                                            },
-                                                            {
-                                                                "label":  "Button border radius",
-                                                                "description":  "Default is 2em (Joubel UI). Lower values are sharper; higher values are more rounded."
-                                                            }
-                                                        ]
-                                         },
-                                         {
-                                             "label":  "Scrollbar",
-                                             "description":  "Colors for the scrollbars in the question area, alternatives, context panel and solution view.",
-                                             "fields":  [
-                                                            {
-                                                                "label":  "Scrollbar width",
-                                                                "description":  "Width in pixels."
-                                                            },
-                                                            {
-                                                                "label":  "Show scrollbar track",
-                                                                "description":  "When enabled, the track behind the scrollbar thumb is visible and its color can be configured."
-                                                            },
-                                                            {
-                                                                "label":  "Scrollbar track color"
-                                                            },
-                                                            {
-                                                                "label":  "Scrollbar thumb color"
-                                                            },
-                                                            {
-                                                                "label":  "Scrollbar thumb hover color"
-                                                            }
-                                                        ]
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "Behavioural settings",
-                          "fields":  [
-                                         {
-                                             "label":  "Randomize alternatives",
-                                             "description":  "Enable to randomize the order of alternatives for each question. When disabled, alternatives are shown in the entered order and the correct alternative must be marked."
-                                         },
-                                         {
-                                             "label":  "Auto continue",
-                                             "description":  "Automatically go to next question when alternative is selected. This needs to be turned off to make the content fully accessible when using a screen reader."
-                                         },
-                                         {
-                                             "label":  "Timeout on correct answers",
-                                             "description":  "Value in milliseconds"
-                                         },
-                                         {
-                                             "label":  "Timeout on wrong answers",
-                                             "description":  "Value in milliseconds"
-                                         },
-                                         {
-                                             "label":  "Enable sound effects"
-                                         },
-                                         {
-                                             "label":  "Enable retry button"
-                                         },
-                                         {
-                                             "label":  "Enable show solution button"
-                                         },
-                                         {
-                                             "label":  "Pass percentage",
-                                             "description":  "Percentage of Total score required for passing the quiz."
-                                         }
-                                     ]
-                      },
-                      {
-                          "label":  "Localize single choice set",
-                          "fields":  [
-                                         {
-                                             "label":  "Label for the \"Next\" button",
-                                             "default":  "Next question"
-                                         },
-                                         {
-                                             "label":  "Label for the \"Show solution\" button",
-                                             "default":  "Show solution"
-                                         },
-                                         {
-                                             "label":  "Label for the \"Retry\" button",
-                                             "default":  "Retry"
-                                         },
-                                         {
-                                             "label":  "Title for the show solution view",
-                                             "default":  "Solution list"
-                                         },
-                                         {
-                                             "label":  "Readspeaker text for correct answer",
-                                             "default":  "Correct!"
-                                         },
-                                         {
-                                             "label":  "Readspeaker text for incorrect answer",
-                                             "default":  "Incorrect!"
-                                         },
-                                         {
-                                             "label":  "Option should have been selected",
-                                             "default":  "Should have been selected"
-                                         },
-                                         {
-                                             "label":  "Option should not have been selected",
-                                             "default":  "Should not have been selected"
-                                         },
-                                         {
-                                             "label":  "Label for the \"mute\" button, to disable feedback sound",
-                                             "default":  "Mute feedback sound"
-                                         },
-                                         {
-                                             "label":  "Label for the \"Close\" button",
-                                             "default":  "Close"
-                                         },
-                                         {
-                                             "label":  "Slide number text",
-                                             "description":  "Announces current slide and total number of slides, variables are :num and :total",
-                                             "default":  "Slide :num of :total"
-                                         },
-                                         {
-                                             "label":  "Textual representation of the score bar for those using a readspeaker",
-                                             "default":  "You got :num out of :total points"
-                                         },
-                                         {
-                                             "label":  "Label for the question number in the solution list",
-                                             "description":  "Announces current question index in solution list, variables are :num",
-                                             "default":  "Question :num"
-                                         },
-                                         {
-                                             "label":  "Assistive technology description for \"Show Solution\" button",
-                                             "default":  "Show the solution. The task will be marked with its correct solution."
-                                         },
-                                         {
-                                             "label":  "Assistive technology description for \"Retry\" button",
-                                             "default":  "Retry the task. Reset all responses and start the task over again."
-                                         }
-                                     ]
-                      }
-                  ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "label": "Alternatives",
+                        "description": "If alternative shuffling is enabled, the first alternative is the correct one. If shuffling is disabled, mark the correct alternative using the \"Correct\" checkbox.",
+                        "entity": "answer",
+                        "field": {
+                            "label": "Alternative",
+                            "fields": [
+                                {
+                                    "label": "Text"
+                                },
+                                {
+                                    "label": "Correct",
+                                    "description": "Only applies when alternative shuffling is disabled."
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "label": "Overall Feedback",
+            "fields": [
+                {
+                    "label": "Popup background color",
+                    "default": "#ffffff"
+                },
+                {
+                    "label": "Feedback body font size",
+                    "description": "Base font size of the feedback message on the results slide (relative to the content font). Per-fragment sizes can also be set in the feedback editor.",
+                    "default": 1
+                },
+                {
+                    "widgets": [
+                        {
+                            "label": "Default"
+                        }
+                    ],
+                    "label": "Define custom feedback for any score range",
+                    "description": "Click the \"Add range\" button to add as many ranges as you need. Example: 0-20% Bad score, 21-91% Average Score, 91-100% Great Score!",
+                    "entity": "range",
+                    "field": {
+                        "fields": [
+                            {
+                                "label": "Score Range"
+                            },
+                            {},
+                            {
+                                "label": "Feedback for defined score range",
+                                "placeholder": "Fill in the feedback"
+                            },
+                            {
+                                "label": "Feedback image",
+                                "description": "Optional image for this score range. Text color and formatting are set in the feedback message editor.",
+                                "fields": [
+                                    {
+                                        "label": "Feedback image"
+                                    },
+                                    {
+                                        "label": "Image position",
+                                        "options": [
+                                            {
+                                                "label": "Above text"
+                                            },
+                                            {
+                                                "label": "Left of text"
+                                            },
+                                            {
+                                                "label": "Right of text"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "label": "Alternative labels",
+            "fields": [
+                {
+                    "label": "Show labels on alternatives",
+                    "default": false
+                },
+                {
+                    "label": "Label style",
+                    "default": "uppercase",
+                    "options": [
+                        {
+                            "label": "Numbers (1, 2, 3)"
+                        },
+                        {
+                            "label": "Uppercase letters (A, B, C)"
+                        },
+                        {
+                            "label": "Lowercase letters (a, b, c)"
+                        },
+                        {
+                            "label": "Uppercase Roman numerals (I, II, III)"
+                        },
+                        {
+                            "label": "Lowercase Roman numerals (i, ii, iii)"
+                        }
+                    ]
+                },
+                {
+                    "label": "Separator after label",
+                    "default": "period",
+                    "options": [
+                        {
+                            "label": "Period (A.)"
+                        },
+                        {
+                            "label": "Parenthesis ((A))"
+                        },
+                        {
+                            "label": "None (A)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Appearance",
+            "fields": [
+                {
+                    "label": "Play area background color"
+                },
+                {
+                    "label": "Alternatives",
+                    "fields": [
+                        {
+                            "label": "Alternatives layout",
+                            "description": "Horizontal places each alternative in its own column (best with short text).",
+                            "options": [
+                                {
+                                    "label": "Single column"
+                                },
+                                {
+                                    "label": "One column per alternative"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Alternative shape",
+                            "description": "Circle works best with short labels. Pill and box respect the alternative border radius setting.",
+                            "options": [
+                                {
+                                    "label": "Box"
+                                },
+                                {
+                                    "label": "Pill"
+                                },
+                                {
+                                    "label": "Circle"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Maximum width per alternative",
+                            "description": "Only used in horizontal layout. Limits how wide each alternative column can grow."
+                        },
+                        {
+                            "label": "Space between alternatives",
+                            "description": "Gap between alternatives in em units. Applies to both single-column and multi-column layouts."
+                        },
+                        {
+                            "label": "Show correct/wrong icons on alternatives",
+                            "description": "Displays a check or cross icon after answering. Turn off when colors alone are enough feedback. For circular alternatives the icon stacks above or below the text."
+                        },
+                        {
+                            "label": "Feedback icon size",
+                            "description": "Relative size of the correct/wrong icon in em units. Smaller values avoid growing short alternatives."
+                        },
+                        {
+                            "label": "Feedback icon vertical alignment",
+                            "description": "Vertical position of the correct/wrong icon to the right of the text (box and pill shapes).",
+                            "options": [
+                                {
+                                    "label": "Top"
+                                },
+                                {
+                                    "label": "Center"
+                                },
+                                {
+                                    "label": "Bottom"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Feedback icon position (circle)",
+                            "description": "Places the correct/wrong icon above or below the text inside circular alternatives.",
+                            "options": [
+                                {
+                                    "label": "Above text"
+                                },
+                                {
+                                    "label": "Below text"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Alternative border radius",
+                            "description": "Corner roundness in em units. Applies to box shape; pill and circle use their own rounding."
+                        },
+                        {
+                            "label": "Use alternative border"
+                        },
+                        {
+                            "label": "Border settings",
+                            "fields": [
+                                {
+                                    "label": "Border width",
+                                    "description": "Thickness in em units."
+                                },
+                                {
+                                    "label": "Border color"
+                                },
+                                {
+                                    "label": "Hover border color"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "Alternative color mode",
+                    "description": "Choose whether all alternatives share the same colors or each position has its own base color.",
+                    "options": [
+                        {
+                            "label": "Uniform colors"
+                        },
+                        {
+                            "label": "Color per position"
+                        }
+                    ]
+                },
+                {
+                    "label": "Alternative colors by position",
+                    "entity": "alternative color",
+                    "field": {
+                        "label": "Alternative color",
+                        "fields": [
+                            {
+                                "label": "Use gradient background"
+                            },
+                            {
+                                "label": "Background color"
+                            },
+                            {
+                                "label": "Gradient background",
+                                "fields": [
+                                    {
+                                        "label": "Gradient angle",
+                                        "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                    },
+                                    {
+                                        "label": "Gradient start color"
+                                    },
+                                    {
+                                        "label": "Gradient end color"
+                                    }
+                                ]
+                            },
+                            {
+                                "label": "Text color"
+                            },
+                            {
+                                "label": "Use gradient background on hover"
+                            },
+                            {
+                                "label": "Hover background color"
+                            },
+                            {
+                                "label": "Hover gradient background",
+                                "fields": [
+                                    {
+                                        "label": "Gradient angle",
+                                        "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                    },
+                                    {
+                                        "label": "Gradient start color"
+                                    },
+                                    {
+                                        "label": "Gradient end color"
+                                    }
+                                ]
+                            },
+                            {
+                                "label": "Hover text color"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "label": "Alternative colors",
+                    "fields": [
+                        {
+                            "label": "Use gradient background"
+                        },
+                        {
+                            "label": "Alternative background color"
+                        },
+                        {
+                            "label": "Gradient background",
+                            "fields": [
+                                {
+                                    "label": "Gradient angle",
+                                    "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                },
+                                {
+                                    "label": "Gradient start color"
+                                },
+                                {
+                                    "label": "Gradient end color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Alternative text color"
+                        },
+                        {
+                            "label": "Use gradient background on hover"
+                        },
+                        {
+                            "label": "Alternative hover background color"
+                        },
+                        {
+                            "label": "Hover gradient background",
+                            "fields": [
+                                {
+                                    "label": "Gradient angle",
+                                    "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                },
+                                {
+                                    "label": "Gradient start color"
+                                },
+                                {
+                                    "label": "Gradient end color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Alternative hover text color"
+                        }
+                    ]
+                },
+                {
+                    "label": "Question area",
+                    "fields": [
+                        {
+                            "label": "Question background color",
+                            "description": "Leave empty for a transparent background."
+                        },
+                        {
+                            "label": "Question padding",
+                            "description": "Inner padding in em units on all sides."
+                        },
+                        {
+                            "label": "Question right padding",
+                            "description": "Minimum space on the right side (for the sound control). Uses the larger value between this and question padding."
+                        },
+                        {
+                            "label": "Question border radius",
+                            "description": "Corner roundness in em units."
+                        },
+                        {
+                            "label": "Use question border"
+                        },
+                        {
+                            "label": "Border settings",
+                            "fields": [
+                                {
+                                    "label": "Border width",
+                                    "description": "Thickness in em units."
+                                },
+                                {
+                                    "label": "Border color"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "Text",
+                    "description": "Colors and font size for the question and alternative label prefix.",
+                    "fields": [
+                        {
+                            "label": "Question text color"
+                        },
+                        {
+                            "label": "Question font size",
+                            "description": "Text size relative to the play area (em). Default is 1."
+                        },
+                        {
+                            "label": "Alternative label prefix color"
+                        }
+                    ]
+                },
+                {
+                    "label": "Context",
+                    "description": "Colors, font size and horizontal padding for the context panel (text and media).",
+                    "fields": [
+                        {
+                            "label": "Context text color"
+                        },
+                        {
+                            "label": "Context font size",
+                            "description": "Text size relative to the play area (em). Default is 1."
+                        },
+                        {
+                            "label": "Context text horizontal padding",
+                            "description": "Left and right padding for context text, relative to the play area (em). Default is 0."
+                        },
+                        {
+                            "label": "Context media horizontal padding",
+                            "description": "Left and right padding for context image or video, relative to the play area (em). Default is 0."
+                        }
+                    ]
+                },
+                {
+                    "label": "Correct answer colors",
+                    "fields": [
+                        {
+                            "label": "Use gradient background"
+                        },
+                        {
+                            "label": "Correct answer background color"
+                        },
+                        {
+                            "label": "Gradient background",
+                            "fields": [
+                                {
+                                    "label": "Gradient angle",
+                                    "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                },
+                                {
+                                    "label": "Gradient start color"
+                                },
+                                {
+                                    "label": "Gradient end color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Correct answer text color"
+                        },
+                        {
+                            "label": "Use correct answer border"
+                        },
+                        {
+                            "label": "Border settings",
+                            "fields": [
+                                {
+                                    "label": "Border width",
+                                    "description": "Thickness in em units."
+                                },
+                                {
+                                    "label": "Border color"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "Wrong answer colors",
+                    "fields": [
+                        {
+                            "label": "Use gradient background"
+                        },
+                        {
+                            "label": "Wrong answer background color"
+                        },
+                        {
+                            "label": "Gradient background",
+                            "fields": [
+                                {
+                                    "label": "Gradient angle",
+                                    "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                },
+                                {
+                                    "label": "Gradient start color"
+                                },
+                                {
+                                    "label": "Gradient end color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Wrong answer text color"
+                        },
+                        {
+                            "label": "Use wrong answer border"
+                        },
+                        {
+                            "label": "Border settings",
+                            "fields": [
+                                {
+                                    "label": "Border width",
+                                    "description": "Thickness in em units."
+                                },
+                                {
+                                    "label": "Border color"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "label": "Icon colors",
+                    "fields": [
+                        {
+                            "label": "Correct answer icon color",
+                            "description": "Defaults to the correct answer text color when not set."
+                        },
+                        {
+                            "label": "Wrong answer icon color",
+                            "description": "Defaults to the wrong answer text color when not set."
+                        },
+                        {
+                            "label": "Solution list icon color",
+                            "description": "Checkmark shown in the solution view."
+                        },
+                        {
+                            "label": "Sound control icon color"
+                        }
+                    ]
+                },
+                {
+                    "label": "Solution view",
+                    "description": "Colors for the solution list overlay opened from the results slide.",
+                    "fields": [
+                        {
+                            "label": "Solution view background color"
+                        },
+                        {
+                            "label": "Solution view header background color",
+                            "description": "Defaults to the solution view background color when not set."
+                        },
+                        {
+                            "label": "Solution view header border color"
+                        },
+                        {
+                            "label": "Solution view title color",
+                            "description": "Defaults to the question text color when not set."
+                        },
+                        {
+                            "label": "Solution view question color",
+                            "description": "Defaults to the question text color when not set."
+                        },
+                        {
+                            "label": "Solution view answer color",
+                            "description": "Defaults to the correct answer text color when not set."
+                        },
+                        {
+                            "label": "Solution view divider color",
+                            "description": "Separator between answers in the solution list."
+                        },
+                        {
+                            "label": "Solution view close button color"
+                        },
+                        {
+                            "label": "Solution view close button hover color"
+                        },
+                        {
+                            "label": "Solution view close button active color"
+                        }
+                    ]
+                },
+                {
+                    "label": "Action buttons (Retry and Show solution)",
+                    "description": "Shared style for Try again and Show solution buttons. Border colors apply only when border is enabled.",
+                    "fields": [
+                        {
+                            "label": "Use gradient background"
+                        },
+                        {
+                            "label": "Button background color"
+                        },
+                        {
+                            "label": "Gradient background",
+                            "fields": [
+                                {
+                                    "label": "Gradient angle",
+                                    "description": "Direction in degrees (0 = upward, 180 = downward)."
+                                },
+                                {
+                                    "label": "Gradient start color"
+                                },
+                                {
+                                    "label": "Gradient end color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Button text color"
+                        },
+                        {
+                            "label": "Button hover background color"
+                        },
+                        {
+                            "label": "Button hover text color"
+                        },
+                        {
+                            "label": "Use button border"
+                        },
+                        {
+                            "label": "Border settings",
+                            "fields": [
+                                {
+                                    "label": "Button border color"
+                                },
+                                {
+                                    "label": "Button hover border color"
+                                }
+                            ]
+                        },
+                        {
+                            "label": "Button border radius",
+                            "description": "Default is 2em (Joubel UI). Lower values are sharper; higher values are more rounded."
+                        }
+                    ]
+                },
+                {
+                    "label": "Scrollbar",
+                    "description": "Colors for the scrollbars in the question area, alternatives, context panel and solution view.",
+                    "fields": [
+                        {
+                            "label": "Scrollbar width",
+                            "description": "Width in pixels."
+                        },
+                        {
+                            "label": "Show scrollbar track",
+                            "description": "When enabled, the track behind the scrollbar thumb is visible and its color can be configured."
+                        },
+                        {
+                            "label": "Scrollbar track color"
+                        },
+                        {
+                            "label": "Scrollbar thumb color"
+                        },
+                        {
+                            "label": "Scrollbar thumb hover color"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Behavioural settings",
+            "fields": [
+                {
+                    "label": "Randomize alternatives",
+                    "description": "Enable to randomize the order of alternatives for each question. When disabled, alternatives are shown in the entered order and the correct alternative must be marked."
+                },
+                {
+                    "label": "Auto continue",
+                    "description": "Automatically go to next question when alternative is selected. This needs to be turned off to make the content fully accessible when using a screen reader."
+                },
+                {
+                    "label": "Timeout on correct answers",
+                    "description": "Value in milliseconds"
+                },
+                {
+                    "label": "Timeout on wrong answers",
+                    "description": "Value in milliseconds"
+                },
+                {
+                    "label": "Enable sound effects"
+                },
+                {
+                    "label": "Enable retry button"
+                },
+                {
+                    "label": "Enable show solution button"
+                },
+                {
+                    "label": "Pass percentage",
+                    "description": "Percentage of Total score required for passing the quiz."
+                }
+            ]
+        },
+        {
+            "label": "Localize single choice set",
+            "fields": [
+                {
+                    "label": "Label for the \"Next\" button",
+                    "default": "Next question"
+                },
+                {
+                    "label": "Label for the \"Show solution\" button",
+                    "default": "Show solution"
+                },
+                {
+                    "label": "Label for the \"Retry\" button",
+                    "default": "Retry"
+                },
+                {
+                    "label": "Title for the show solution view",
+                    "default": "Solution list"
+                },
+                {
+                    "label": "Readspeaker text for correct answer",
+                    "default": "Correct!"
+                },
+                {
+                    "label": "Readspeaker text for incorrect answer",
+                    "default": "Incorrect!"
+                },
+                {
+                    "label": "Option should have been selected",
+                    "default": "Should have been selected"
+                },
+                {
+                    "label": "Option should not have been selected",
+                    "default": "Should not have been selected"
+                },
+                {
+                    "label": "Label for the \"mute\" button, to disable feedback sound",
+                    "default": "Mute feedback sound"
+                },
+                {
+                    "label": "Label for the \"Close\" button",
+                    "default": "Close"
+                },
+                {
+                    "label": "Slide number text",
+                    "description": "Announces current slide and total number of slides, variables are :num and :total",
+                    "default": "Slide :num of :total"
+                },
+                {
+                    "label": "Textual representation of the score bar for those using a readspeaker",
+                    "default": "You got :num out of :total points"
+                },
+                {
+                    "label": "Label for the question number in the solution list",
+                    "description": "Announces current question index in solution list, variables are :num",
+                    "default": "Question :num"
+                },
+                {
+                    "label": "Assistive technology description for \"Show Solution\" button",
+                    "default": "Show the solution. The task will be marked with its correct solution."
+                },
+                {
+                    "label": "Assistive technology description for \"Retry\" button",
+                    "default": "Retry the task. Reset all responses and start the task over again."
+                }
+            ]
+        }
+    ]
 }
