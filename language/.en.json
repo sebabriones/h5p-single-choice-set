@@ -844,7 +844,7 @@
                 },
                 {
                     "label": "Text",
-                    "description": "Colors and font size for the question and alternative label prefix.",
+                    "description": "Colors and font size for the question, alternatives and alternative label prefix.",
                     "fields": [
                         {
                             "label": "Question text color"
@@ -852,6 +852,10 @@
                         {
                             "label": "Question font size",
                             "description": "Text size relative to the play area (em). Default is 1."
+                        },
+                        {
+                            "label": "Alternative font size",
+                            "description": "Text size of alternatives relative to the play area (em). Default is 1."
                         },
                         {
                             "label": "Alternative label prefix color"

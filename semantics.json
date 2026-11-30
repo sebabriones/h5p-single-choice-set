@@ -2148,7 +2148,7 @@
         "label": "Text",
         "importance": "low",
         "optional": true,
-        "description": "Colors and font size for the question and alternative label prefix.",
+        "description": "Colors and font size for the question, alternatives and alternative label prefix.",
         "fields": [
           {
             "name": "question",
@@ -2166,6 +2166,17 @@
             "type": "number",
             "label": "Question font size",
             "description": "Text size relative to the play area (em). Default is 1.",
+            "default": 1,
+            "min": 0.5,
+            "max": 3,
+            "decimals": 2,
+            "unit": "em"
+          },
+          {
+            "name": "alternativeFontSize",
+            "type": "number",
+            "label": "Alternative font size",
+            "description": "Text size of alternatives relative to the play area (em). Default is 1.",
             "default": 1,
             "min": 0.5,
             "max": 3,

@@ -14,6 +14,7 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
     questionText: '#333333',
     contextText: '#555555',
     questionFontSize: 1,
+    alternativeFontSize: 1,
     contextFontSize: 1,
     contextTextPaddingX: 0,
     contextMediaPaddingX: 0,
@@ -108,6 +109,7 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
     questionBorderRadius: '--sc-question-border-radius',
     alternativeBorderRadius: '--sc-alternative-border-radius',
     questionFontSize: '--sc-question-font-size',
+    alternativeFontSize: '--sc-alternative-font-size',
     contextFontSize: '--sc-context-font-size',
     contextTextPaddingX: '--sc-context-text-padding-x',
     contextMediaPaddingX: '--sc-context-media-padding-x'
@@ -379,6 +381,7 @@ H5P.SingleChoiceSetCFRD = H5P.SingleChoiceSetCFRD || {};
       questionText: text.question,
       contextText: pickValue(context.textColor, text.context),
       questionFontSize: text.questionFontSize,
+      alternativeFontSize: text.alternativeFontSize,
       contextFontSize: pickValue(context.fontSize, text.contextFontSize),
       contextTextPaddingX: pickValue(context.textPaddingX, text.contextTextPaddingX),
       contextMediaPaddingX: pickValue(context.mediaPaddingX, text.contextMediaPaddingX),

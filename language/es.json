@@ -791,7 +791,7 @@
                 },
                 {
                     "label": "Texto",
-                    "description": "Colores y tamaño de letra de la pregunta y del prefijo de etiqueta de alternativa.",
+                    "description": "Colores y tamaño de letra de la pregunta, las alternativas y el prefijo de etiqueta de alternativa.",
                     "fields": [
                         {
                             "label": "Color de texto de la pregunta"
@@ -799,6 +799,10 @@
                         {
                             "label": "Tamaño de letra de la pregunta",
                             "description": "Tamaño relativo al área de juego (em). El valor por defecto es 1."
+                        },
+                        {
+                            "label": "Tamaño de letra de las alternativas",
+                            "description": "Tamaño del texto de las alternativas relativo al área de juego (em). El valor por defecto es 1."
                         },
                         {
                             "label": "Color del prefijo de etiqueta de alternativa"

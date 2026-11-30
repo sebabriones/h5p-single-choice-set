@@ -11,6 +11,7 @@
   --sc-question-color: #333333;
   --sc-context-color: #555555;
   --sc-question-font-size: 1em;
+  --sc-alternative-font-size: 1em;
   --sc-context-font-size: 1em;
   --sc-context-text-padding-x: 0em;
   --sc-context-media-padding-x: 0em;
@@ -946,7 +947,11 @@ li.h5p-sc-alternative.h5p-sc-drummed .h5p-sc-status {
 }
 
 .h5p-sc-play-area ul.h5p-sc-alternatives,
-.h5p-sc-play-area li.h5p-sc-alternative,
+.h5p-sc-play-area li.h5p-sc-alternative {
+  font-size: var(--sc-alternative-font-size, 1em);
+  line-height: 1.5;
+}
+
 .h5p-sc-play-area .h5p-sc-label,
 .h5p-sc-play-area .h5p-sc-label * {
   font-size: inherit;
